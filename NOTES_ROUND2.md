@@ -111,3 +111,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - ktdomsyou's own outlier check was done earlier in round 1 (0 qualifying). Dialog pass only this round.
 - latextemptressbackup (NEW, from ktdomsyou): 1 tile only, median 293K. DJ6WHb5i4SX 293K = same shortcode as latex.temptress's DJ6WHb5i4SX, dated 21 May 2025 in round 1 (OUT). 0 qualifying.
 - nancymiss25 (NEW, from ktdomsyou): 12 tiles, median 137K. 150K+ all OUT: DeKBKQCJ4OP 632K (6 Oct 2026), DeJ4PdhIHhg 152K (6 Oct 2026), Dd7J6LdRkWp 152K (1 Oct 2026), Dd1e2_go6Sm 1.0M (28 Sep 2026), Ddy1B1AoFIz 185K (27 Sep 2026). 0 qualifying.
+- sophiaxxsahara (NEW, from ktdomsyou): 12 tiles, median 3.6K. 150K+: DfaTuyKNj0F 208K (7 Nov 2026, OUT). 0 qualifying.
