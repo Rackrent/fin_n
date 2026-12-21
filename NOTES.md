@@ -165,3 +165,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @before_and_after_latex — scanned (15 tiles). None at 150K+.
 ### @cherry.inleather — scanned (15 tiles). None at 150K+.
 ### @jules_in_leather — scanned (15 tiles). None at 150K+.
+
+### @larah_loves_latex — scanned (15 tiles). None at 150K+.
+### @latex.olesya — scanned (2 tiles only). None at 150K+.
+### @latex.temptress — scanned (3 tiles). 150K+: DJ6WHb5i4SX 293K (post 21 May 2025, OUT). Result: 0 qualifying.
