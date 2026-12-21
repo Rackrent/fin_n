@@ -54,3 +54,7 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - lady_hoda777 (NEW, from goddess_lena_official): 12 tiles, median 145K. 150K+ all OUT: DfZ1dzgIsTm 447K (13 Nov), De9P5fai5Dh 387K (2 Nov), De2IgDCCfbM 182K (23 Oct), DeZ5SH6iRQU 245K (14 Oct), DeUk3luifrX 502K (12 Oct). 0 qualifying.
 - love_g.n (NEW, from goddess_lena_official): 12 tiles, median 49.8K. 150K+: DMU4QiKAGbt 231K (3 Aug 2025, OUT), DKCzBAKNLV0 323K (30 Jun 2025, OUT). 0 qualifying.
 - miluskaprsic (NEW, from goddess_lena_official): 12 tiles, median 10.3K, 150K+ none. 0 qualifying.
+
+## Handle file updated (2026-12-21 12:36 IST)
+- Added 13 niche handles to data/handles_findom.txt: latex.annet, femmeisgod, lady.slaya.boss, pink_dianaa, yourdutchgoddess, xdonnavalentina, nerezzauniverse, mrsavasteele, nasti.black_, annaxdelyla, lady_hoda777, love_g.n, miluskaprsic.
+- Not added (adjacent, feet/nail content): heelsofmine, mar_gotfeetoff, feetmodel_25, halanails.more.
