@@ -209,3 +209,5 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @miss.romano_ — scanning (12 tiles). 150K+: Dg9ThX1Ioof 161K, Dg2XtiLhKxX 480K, Dg1iLgpo7mP 349K, DgwKeZ-ImZt 2.6M.
 - IN WINDOW but OFF-NICHE: https://www.instagram.com/miss.romano_/reel/Dg9ThX1Ioof/ — 161K views (grid), post 2026-12-15 05:44 UTC (6 days), 9,530 likes, 330 comments, 112 shares, 2,527 saves (reel page). Caption "gymgirl :)", gym content, not findom/latex.
 - Still to date: Dg2XtiLhKxX, Dg1iLgpo7mP, DgwKeZ-ImZt.
+- miss.romano_ complete. Other 150K+ tiles dated OUT: Dg2XtiLhKxX 480K (12 Dec), Dg1iLgpo7mP 349K (12 Dec), DgwKeZ-ImZt 2.6M (10 Dec).
+- miss.romano_ summary: 1 in-window reel, off-niche (gym). Usual baseline not computed.
