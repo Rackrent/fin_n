@@ -81,3 +81,7 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - siincerelyalexis (NEW): 0 reels, redirected to profile (no reels grid). 0 qualifying.
 - s1ncerelymariee (NEW): 12 tiles, median 3.7K, 150K+ none. 0 qualifying.
 - Not checked yet: imskyethereal, lacyloweee, cherryyloveexo, selma_olssons (niche-looking; maybe check).
+- imskyethereal (NEW): 12 tiles, median 1.7K, 150K+ none. 0 qualifying.
+- lacyloweee (NEW): 3 tiles, median 9.7K, 150K+ none. 0 qualifying.
+- cherryyloveexo (NEW): 12 tiles, median 398, 150K+ none. 0 qualifying.
+- Not checked from goddess_mitsuki: selma_olssons (not niche-looking; skipped).
