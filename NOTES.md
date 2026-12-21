@@ -188,3 +188,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @_miss.provocateur_ — scanned (9 tiles). 150K+: Daex7WTIizc 202K (post 7 July, OUT). Result: 0 qualifying.
 ### @her_appetence — scanned (15 tiles). None at 150K+.
+
+### @gummipuppet — scanned (15 tiles). 150K+: DZ3OAMnJ0FF 165K (post 22 June, OUT). Result: 0 qualifying.
+### @boundblissd — scanned (12 tiles). 150K+: long-form reel id (DQxWVvagguHATbDLwk7PbBqSq9sLWQb94IN1oA0) 172K (post 8 November 2025, OUT). Result: 0 qualifying. Note: some reel links use a long ID; open the tile by clicking to read its date.
