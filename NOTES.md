@@ -40,3 +40,8 @@ Grid view counts = "live DOM read" (grid overlay). Dates = "reel page <time date
 - 150K+ tiles: 776K (DbqpTQpzpNp, pub 2026-08-05), 675K (DcTm7aVTgxA, 2026-08-21), 337K (DcDHrNuTprY, 2026-08-15), 238K (Dcj-4QWzzDs, 2026-08-27), 214K (Dbv2gQOzuDv, 2026-08-07)
 - Result: 0 qualifying reels in the last 7 days. Creator's grid averages below 150K; the 150K+ hits are all 4+ months old.
 - Caveat: the 776K grid value conflicts with the 23.6K on its reel page. Unresolved.
+
+### @evilqueenpriv — IN PROGRESS (grid partly loaded, 24 tiles)
+150K+ grid tiles (live DOM read): CsW0oEWgMUR 2.3M, DU8WFlFigkO 752K, DRpFQKTjOqr 731K, DZZ6xqZq2DQ 710K, DZU0jbjqmEX 834K, Dba2DlWqkVY 518K, Daf29P6q0k_ 342K, DZdLAiJK8sw 303K, Da42guXKzba 270K, DakstukqdeU 281K, DaIqBsuK9Hs 225K, DYFCvu9KqhO 210K, DX9CZV-KRzq 217K, DYk-ounpaJg 200K, DZSRSGWqIij 194K, DZkXzobKLzX 169K, DcHMRMMNMAS 156K
+Dated so far: Daf29P6q0k_ = 2026-07-07 (not in last 7 days).
+Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles whose codes look recent.
