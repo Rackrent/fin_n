@@ -35,3 +35,8 @@ Grid view counts = "live DOM read" (grid overlay). Dates = "reel page <time date
 - Next: check the most recent shortcodes (Dg* range) for darknmist.
 - Tool note: links after tile 12 on /darknmist/reels/ are plain-text URLs injected by a browser extension (sf-hover), not grid tiles. Only the first 12 tiles carry view counts in the DOM. A real per-creator scan needs scrolling to load more tiles.
 - Status: darknmist partly scanned (0 qualifying reels in last 7 days from the 12 visible tiles). Remaining creators: 14 not started.
+
+### @darknmist — COMPLETE (27 tiles loaded by scrolling)
+- 150K+ tiles: 776K (DbqpTQpzpNp, pub 2026-08-05), 675K (DcTm7aVTgxA, 2026-08-21), 337K (DcDHrNuTprY, 2026-08-15), 238K (Dcj-4QWzzDs, 2026-08-27), 214K (Dbv2gQOzuDv, 2026-08-07)
+- Result: 0 qualifying reels in the last 7 days. Creator's grid averages below 150K; the 150K+ hits are all 4+ months old.
+- Caveat: the 776K grid value conflicts with the 23.6K on its reel page. Unresolved.
