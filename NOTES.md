@@ -146,3 +146,8 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @mistresschievous — scanned (15 tiles). None at 150K+.
 ### @mistressfelinaa — scanned (12 tiles). 150K+: DdoxkuDNZL6 401K (post 23 September, OUT); DcjfGp0tVAg 153K (post 28 August, OUT). Result: 0 qualifying.
+
+### @noirqueeniewow — scanned (15 tiles). None at 150K+.
+### @queennoire.rouge — UNAVAILABLE
+### @saradomsyou — UNAVAILABLE
+### @the.goddess.kara — scanned (15 tiles). None at 150K+.
