@@ -158,3 +158,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @thequeentrish — scanned (15 tiles). None at 150K+.
 ### @trinityyyy_princess — scanned (15 tiles). 150K+: DYj3XDHuYbN 696K (post 20 May, OUT), DYPqZDSRhiI 152K (post 12 May, OUT). Result: 0 qualifying.
+
+### @xoprincesspetra — scanned (15 tiles). 150K+: C2hNzmAJJ3F 198K (post 25 January 2024, OUT). Result: 0 qualifying.
+### @zoe.sweetfeett — scanned (15 tiles). 150K+: DdVBX4JIchH 434K (post 16 September, OUT); DdFnQ1IoUtJ 236K (post 10 September, OUT). Result: 0 qualifying.
