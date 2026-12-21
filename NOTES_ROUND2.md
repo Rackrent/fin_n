@@ -14,3 +14,8 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - Profile "suggested accounts" on leather.annet: no suggestion list was found on the profile page.
 - New handles added to handles_findom.txt: none yet.
 - Outlier checks: none run yet.
+
+## Reclassification (user, 2026-12-21 12:27 IST)
+- ladylonglegsx (DhAt8LOMqRu, 573K): NOT findom niche. Excluded from niche winners.
+- misscass2025 (DhFbxCjojOl, 164K): NOT findom niche. Excluded from niche winners.
+- Following-list pass on the 93 accounts: stopped at the user's request before any results were recorded.

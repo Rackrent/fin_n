@@ -53,3 +53,7 @@ Built from per-creator logs in NOTES.md. Update after each creator.
 - Qualifying in-window outliers are rare: 3 on-niche-or-adjacent out of ~80 scanned creators.
 - Most 150K+ hits cluster 1–4 months back; the in-window ones come from creators whose recent median is low (leather.annet, misscass2025), so a low baseline plus a spike is the strongest signal.
 - Shortcode prefixes do not predict date (e.g. Dg-prefix spans Nov–Dec 2025 and Nov 2026); always read the date from the reel page.
+
+## Correction (2026-12-21 12:27 IST)
+- ladylonglegsx and misscass2025 are NOT findom niche per user. Remove from niche winners.
+- Remaining niche winner: leather.annet (DhFPwrGIzcT, 165K, 18 Dec, latex niche).
