@@ -109,3 +109,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - ktdomsyou (5th account of batch 2; dialog following): kayleigh.gibby, nikitacaslidareels, nancymiss25, latextemptressbackup, missdiananoir (in list), thegirllikesfun, sophiasaharalatex (in list), evilqueenpriv (in list), goddesskiragold_x, marieoncamera, itsnikitacaslida, sophiaxxsahara.
 - NEW niche candidates to check next batch: latextemptressbackup (latex), nancymiss25, sophiaxxsahara, kayleigh.gibby. Not yet checked.
 - ktdomsyou's own outlier check was done earlier in round 1 (0 qualifying). Dialog pass only this round.
+- latextemptressbackup (NEW, from ktdomsyou): 1 tile only, median 293K. DJ6WHb5i4SX 293K = same shortcode as latex.temptress's DJ6WHb5i4SX, dated 21 May 2025 in round 1 (OUT). 0 qualifying.
