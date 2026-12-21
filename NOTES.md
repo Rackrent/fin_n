@@ -50,3 +50,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - 150K+ tiles (grid, live DOM): CsW0oEWgMUR 2.3M, DZU0jbjqmEX 834K, DU8WFlFigkO 752K, DRpFQKTjOqr 731K, Dba2DlWqkVY 518K, Daf29P6q0k_ 342K (dated 2026-07-07), DZdLAiJK8sw 303K, DakstukqdeU 281K, Da42guXKzba 270K, DaIqBsuK9Hs 225K, DX9CZV-KRzq 217K, DYFCvu9KqhO 210K, DYk-ounpaJg 200K, DffQsdkqLzH 195K, DZSRSGWqIij 194K, DZkXzobKLzX 169K, DfU1FFYNnIL 183K, De1rM33q912 159K, DcHMRMMNMAS 156K, DgIYPUEKe_2 153K (dated 2026-11-24)
 - Newest tiles (Dg/Dh range): highest DhLU8sWtzH_ 28.3K. Dg tiles under 150K.
 - Result: 0 qualifying reels in the last 7 days.
+
+### @ruledbystassia — UNAVAILABLE
+- instagram.com/ruledbystassia/reels/ shows "Sorry, this page isn't available" (removed, renamed or restricted). Check the handle list for a renamed account. Skipped.
