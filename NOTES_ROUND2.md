@@ -99,3 +99,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - foxyboots_official (goddess_xena_ follow, not in handle file, unclear niche—footwear): 12 tiles, median 9.6K, 150K+ none. 0 qualifying. Not added to handle file (not findom/latex/femdom).
 - thesecret365 (goddess_xena_ follow, unclear niche—lifestyle/motivational-style handle): 12 tiles, median 84.2K. 150K+: Dguo2EbBbOe 505K (9 Dec, OUT), DgbUx2QBfUm 198K (2 Dec, OUT). 0 qualifying. Not added to handle file (niche unclear).
 - julcziaa (goddess_xena_ follow, niche unclear): 12 tiles, median 47.7K, 150K+ none. 0 qualifying. Not added to handle file.
+- mindsetsprache (goddess_xena_ follow, niche unclear—mindset/motivational): 12 tiles, median 134K. 150K+ all dated, all OUT: DgaXY5GR79u 908K (1 Dec), DgdR3k7Ieem 352K (3 Dec), DgiI9I2IVrl 317K (4 Dec), Dg0W2xSRyYj 191K (11 Dec, ~9.4 days, OUT). 0 qualifying. Not added to handle file.
