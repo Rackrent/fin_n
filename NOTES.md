@@ -123,3 +123,5 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @goddesslaraknox — scanned (15 tiles). None at 150K+.
 ### @its.mistress.seren — UNAVAILABLE
 ### @jjayqueenishere — scanned (15 tiles). None at 150K+.
+
+### @katiedomsyou — scanned (12 tiles). 150K+ tiles: Da8MgyRtPpc 14.5M (post 2026-07-18, OUT), DD5G4ZwIRaj 5.2M (post 23 December 2024, OUT). Result: 0 qualifying.
