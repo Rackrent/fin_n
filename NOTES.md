@@ -80,3 +80,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @thehouseofsinn — COMPLETE (15 tiles)
 - No tile at 150K+. Top tiles 22-44K. Median ~20K.
 - Result: 0 qualifying reels.
+
+### @libidex — COMPLETE (15 tiles)
+- No tile at 150K+. Top 32K. Newest tiles (Dh*) 7K.
+- Result: 0 qualifying reels.
