@@ -130,3 +130,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @lady_denight_official — scanned (15 tiles). None at 150K+.
 
 ### @lady_diyosa — scanned (12 tiles). 150K+: DfP4xF0o6sF 186K (collab owned by devavenera.official, post 2 November, OUT); Dew3qurtQkN 198K (post 21 October, OUT). Result: 0 qualifying.
+
+### @lady_perse_ — UNAVAILABLE
+### @ladykaty420 — scanned (15 tiles). None at 150K+.
+### @ladylexiofficial — scanned (12 tiles). 150K+: Dg2zFfOgHgL 169K (collab, post 12 December, OUT); Dcy_idXqQk3 400K (post 3 September, OUT); Dcdb59iqweZ 562K (post 25 August, OUT). Result: 0 qualifying.
