@@ -106,3 +106,6 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - goddesslaraknox: dialog following = maximalist.homes, miajajah, itsmisspatricia, explomo_urbex, andy.okay, dr.vegan, evilqueenpriv, blacksabbath, realamyedwards, slingshot_uk, abramovicinstitute, cknox481. Niche-looking: itsmisspatricia (to check).
 - miajajah: OFF-NICHE (general photography/lifestyle, agency contact). Median 1.8M; 12 tiles all 435K–16.5M. Not checked further, not added.
 - itsmisspatricia (NEW, from goddesslaraknox): 12 tiles, median 3.0K. 150K+: DdtW3dClFYi 200K (25 Sep 2026, OUT), DbKOlziiZ0A 171K (24 Jul 2026, OUT). 0 qualifying. Niche unclear from grid; not added to handle file.
+- ktdomsyou (5th account of batch 2; dialog following): kayleigh.gibby, nikitacaslidareels, nancymiss25, latextemptressbackup, missdiananoir (in list), thegirllikesfun, sophiasaharalatex (in list), evilqueenpriv (in list), goddesskiragold_x, marieoncamera, itsnikitacaslida, sophiaxxsahara.
+- NEW niche candidates to check next batch: latextemptressbackup (latex), nancymiss25, sophiaxxsahara, kayleigh.gibby. Not yet checked.
+- ktdomsyou's own outlier check was done earlier in round 1 (0 qualifying). Dialog pass only this round.
