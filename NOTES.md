@@ -172,3 +172,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @latexcrazy — scanned (15 tiles). None at 150K+.
 ### @latexthrowback_ — scanned (12 tiles). 150K+: DgQWqxgx7kI 206K (post 28 November, OUT); DeuHHSxt_op 164K (post 20 October, OUT); DdhXae1MJRo 812K (post 21 September, OUT). Result: 0 qualifying.
+
+### @leather.annet — scanning (15 tiles). 150K+: DhFPwrGIzcT 165K.
+- **CANDIDATE (in window):** https://www.instagram.com/leather.annet/reel/DhFPwrGIzcT/ — 165K views (grid overlay, live DOM), post time 2026-12-18 19:32 UTC (about 2.5 days before scan), 1,739 likes, 16 comments, 35 shares, 115 saves (reel page). No caption text visible in the page read.
+- Baseline to compute next.
