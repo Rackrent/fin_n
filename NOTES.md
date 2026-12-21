@@ -218,3 +218,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @miss_nyu — UNAVAILABLE
 ### @miss_gonegirl86 — scanned (15 tiles). None at 150K+.
 ### @miss_s_maxwell — scanned (15 tiles). None at 150K+.
+
+### @misscass2025 — scanning (12 tiles). 150K+: DhFbxCjojOl 164K, Dg417eZoGY5 272K, DFSP8p8IsYm 831K.
+- IN WINDOW, NICHE-ADJACENT: https://www.instagram.com/misscass2025/reel/DhFbxCjojOl/ — 164K views (grid), post 2026-12-18 09:29 UTC (2.9 days), 1,173 likes, 11 comments, 27 shares, 214 saves (reel page). Caption "That's my stop #reels #viralvideos". Comments reference shoes/heels, so it is footwear/heel content. Not explicitly findom/latex.
