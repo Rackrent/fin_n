@@ -33,3 +33,5 @@ Grid view counts = "live DOM read" (grid overlay). Dates = "reel page <time date
 - Dbv2gQOzuDv | grid 214k | not yet checked
 - Tiles 1-12 are all older than 7 days or not checked. Newest-dated candidates not found in top 12.
 - Next: check the most recent shortcodes (Dg* range) for darknmist.
+- Tool note: links after tile 12 on /darknmist/reels/ are plain-text URLs injected by a browser extension (sf-hover), not grid tiles. Only the first 12 tiles carry view counts in the DOM. A real per-creator scan needs scrolling to load more tiles.
+- Status: darknmist partly scanned (0 qualifying reels in last 7 days from the 12 visible tiles). Remaining creators: 14 not started.
