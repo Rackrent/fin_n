@@ -42,3 +42,11 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - pink_dianaa: 12 tiles, median 781, 150K+ none. 0 qualifying.
 - yourdutchgoddess: 12 tiles, median 2.2K, 150K+ none. 0 qualifying.
 - xdonnavalentina: 12 tiles, median 40K. 150K+: Dgh7rMJN8vo 283K (8 Dec, OUT), Dg2zFfOgHgL 170K (12 Dec, collab redirected to 1800dominatrix, OUT). 0 qualifying.
+
+## Dialog-method pass: goddess_lena_official (following, real list)
+- Visible following: annaxdelyla, heelsofmine, mar_gotfeetoff, love_g.n, mrsavasteele, nasti.black_, tatix_miss (in list), feetmodel_25, miluskaprsic, halanails.more, mojechwile2, lady_hoda777.
+- Adjacent (feet/nails, not checked): heelsofmine, mar_gotfeetoff, feetmodel_25, halanails.more.
+- nerezzauniverse (from domina_katyaa): 12 tiles, median 14.3K, 150K+ none. 0 qualifying.
+- mrsavasteele (NEW): 12 tiles, median 11.9K, 150K+ none. 0 qualifying.
+- nasti.black_ (NEW): 12 tiles, median 1.9K. 150K+: DYpAdo0u2M_ 677K (22 May, OUT), DYiAbmXRkJT 250K (20 May, OUT). 0 qualifying.
+- Not checked yet: annaxdelyla, love_g.n, miluskaprsic, mojechwile2, lady_hoda777.
