@@ -103,3 +103,5 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 
 ## Batch 2 (handle-file order, from goddesskiragold_backup)
 - goddesskiragold_backup: dialog following = goddesskiragold_x only (already known). No new niche handles. Outlier check from round 1 stands (0 qualifying).
+- goddesslaraknox: dialog following = maximalist.homes, miajajah, itsmisspatricia, explomo_urbex, andy.okay, dr.vegan, evilqueenpriv, blacksabbath, realamyedwards, slingshot_uk, abramovicinstitute, cknox481. Niche-looking: itsmisspatricia (to check).
+- miajajah: OFF-NICHE (general photography/lifestyle, agency contact). Median 1.8M; 12 tiles all 435K–16.5M. Not checked further, not added.
