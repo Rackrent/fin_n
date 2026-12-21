@@ -109,3 +109,8 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @anushdominates — scanned (12 tiles). No tile at 150K+. Top 2.3K. Result: 0.
 ### @domina_katyaa — scanned (15 tiles). No tile at 150K+. Top 3K. Result: 0.
+
+### @fetishladyelisa — UNAVAILABLE
+### @goddess_lena_official — scanned (15 tiles). None at 150K+.
+### @goddess_marri — PRIVATE
+### @goddess_marri_ — scanned (15 tiles). None at 150K+.
