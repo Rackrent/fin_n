@@ -19,3 +19,8 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - ladylonglegsx (DhAt8LOMqRu, 573K): NOT findom niche. Excluded from niche winners.
 - misscass2025 (DhFbxCjojOl, 164K): NOT findom niche. Excluded from niche winners.
 - Following-list pass on the 93 accounts: stopped at the user's request before any results were recorded.
+
+## Following pass — leather.annet (niche winner)
+- leather.annet: bio says "Love leather and latex", main account @latex.annet. Following list shows 5 (visible: latex.annet, treasurewhisperer).
+- NEW HANDLE: latex.annet (niche: latex, linked from leather.annet bio). Checked: 12 tiles, grid median 2.9K, 150K+ none. 0 qualifying. Reel dates not needed since no 150K+ tile.
+- treasurewhisperer: OFF-NICHE (general content). Not checked further.
