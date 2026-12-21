@@ -7,3 +7,10 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 
 ## Outlier checks
 (appended per account)
+
+## Discovery attempts (2026-12-21, ~12:30 IST)
+- Instagram keyword search "findom": returned "No results available at this time". Not usable.
+- Hashtag page #findom: grid loaded, but reel links carry no owner handle. Opening them redirected to the general feed. Results were mostly off-niche (example owner: treasurewhisperer, general content, 6.66M views, date not readable). Not a findom account.
+- Profile "suggested accounts" on leather.annet: no suggestion list was found on the profile page.
+- New handles added to handles_findom.txt: none yet.
+- Outlier checks: none run yet.
