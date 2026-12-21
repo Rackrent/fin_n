@@ -35,3 +35,10 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - Niche candidates NEW (not in handle file): femmeisgod, lady.slaya.boss, pink_dianaa, yourdutchgoddess, xdonnavalentina, nerezzauniverse. Not yet outlier-checked.
 - Already in handle file: goddess_marri_, goddesslaraknox, ktdomsyou, missdiananoir.
 - Likely off-niche: dancinggabrielladev, trailblaizerportraits (to confirm).
+
+## Outlier checks — from domina_katyaa's dialog (niche candidates)
+- femmeisgod: 12 tiles, grid median 6.9K, 150K+ none. 0 qualifying.
+- lady.slaya.boss: 2 tiles, median 1.5K, 150K+ none. 0 qualifying.
+- pink_dianaa: 12 tiles, median 781, 150K+ none. 0 qualifying.
+- yourdutchgoddess: 12 tiles, median 2.2K, 150K+ none. 0 qualifying.
+- xdonnavalentina: 12 tiles, median 40K. 150K+: Dgh7rMJN8vo 283K (8 Dec, OUT), Dg2zFfOgHgL 170K (12 Dec, collab redirected to 1800dominatrix, OUT). 0 qualifying.
