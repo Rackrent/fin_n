@@ -221,3 +221,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @misscass2025 — scanning (12 tiles). 150K+: DhFbxCjojOl 164K, Dg417eZoGY5 272K, DFSP8p8IsYm 831K.
 - IN WINDOW, NICHE-ADJACENT: https://www.instagram.com/misscass2025/reel/DhFbxCjojOl/ — 164K views (grid), post 2026-12-18 09:29 UTC (2.9 days), 1,173 likes, 11 comments, 27 shares, 214 saves (reel page). Caption "That's my stop #reels #viralvideos". Comments reference shoes/heels, so it is footwear/heel content. Not explicitly findom/latex.
+- misscass2025 complete. Grid baseline (12 tiles): median 59.9K incl. candidate; 50.4K excl. Recent tiles median ~39K. Candidate 164K ≈ 3 to 4x usual.
+- Other 150K+ tiles dated: Dg417eZoGY5 272K (13 Dec, 7.8 days, OUT), DFSP8p8IsYm 831K (26 Jan 2025, OUT).
+- RESULT: 1 in-window reel, clearly above usual, but NICHE-ADJACENT (heels/footwear; not explicitly findom/latex). Not watched.
