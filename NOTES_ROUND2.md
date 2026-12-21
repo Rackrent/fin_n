@@ -24,3 +24,6 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - leather.annet: bio says "Love leather and latex", main account @latex.annet. Following list shows 5 (visible: latex.annet, treasurewhisperer).
 - NEW HANDLE: latex.annet (niche: latex, linked from leather.annet bio). Checked: 12 tiles, grid median 2.9K, 150K+ none. 0 qualifying. Reel dates not needed since no 150K+ tile.
 - treasurewhisperer: OFF-NICHE (general content). Not checked further.
+
+## Following pass (in handle-file order)
+- 1800dominatrix: following shows 1800prod (not niche, appears to be a production account), treasurewhisperer (off-niche). No new niche handles.
