@@ -85,3 +85,14 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - lacyloweee (NEW): 3 tiles, median 9.7K, 150K+ none. 0 qualifying.
 - cherryyloveexo (NEW): 12 tiles, median 398, 150K+ none. 0 qualifying.
 - Not checked from goddess_mitsuki: selma_olssons (not niche-looking; skipped).
+
+## goddess_xena_ dialog (real following)
+- Visible: julcziaa, mikaworldworkout, misscourtneyboss, mindsetsprache, thenatashaqueen, goddesskiragold_x (collab, in list), tatix_miss, evilqueenpriv, ktdomsyou, layceekatebale, foxyboots_official, thesecret365.
+- misscourtneyboss (NEW): 12 tiles, median 10.8K, 150K+ none. 0 qualifying.
+- thenatashaqueen (NEW): 12 tiles, median 13K, 150K+ none. 0 qualifying.
+- layceekatebale (NEW): 12 tiles, median 171K. 150K+ tiles:
+  - Dg_JPdex4Rc 265K, 15 Dec 2026 22:53 UTC (~5 days, IN WINDOW). ~1.5x creator median 171K. BORDERLINE, not clearly above usual. Not counted.
+  - Dg4z47OxvTW 214K, 13 Dec 11:50 UTC (~7.3 days, OUT by hours).
+  - Dgr6HYWoOfw 302K, 8 Dec (OUT). DgpHM2MRdm1 458K, 7 Dec (OUT). DgmpYspRDsT 171K, 6 Dec (OUT). Dgj8vTmxDdS 759K, 5 Dec (OUT).
+  - 0 clear qualifying.
+- Not checked: foxyboots_official, thesecret365 (unclear niche), julcziaa, mindsetsprache (likely off-niche).
