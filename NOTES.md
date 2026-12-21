@@ -106,3 +106,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - 150K+ tiles: Dg2zFfOgHgL 169K (first time element 2026-12-14 was a comment; post label "12 December", i.e. 9 days old, OUT), DVbIsadgO3z 8.6M (older).
 - Newest tiles: DhJQPAsAYlP 30.8K, DhJNGZqy0j4 81.3K, DhDu7fughst 61.4K. Median around 70K.
 - Result: 0 qualifying reels in the last 7 days (pending re-check of the DhJ tiles if >150K; none are).
+
+### @anushdominates — scanned (12 tiles). No tile at 150K+. Top 2.3K. Result: 0.
+### @domina_katyaa — scanned (15 tiles). No tile at 150K+. Top 3K. Result: 0.
