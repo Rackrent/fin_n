@@ -67,3 +67,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - Grid: 150K+ tiles are DgpOwFrRzAX (164K, pub 2026-12-08, 13 days old, out) and DgfEkHqgcdk (163K, pub 2026-12-04, out).
 - Newest tiles (Dh*) 5.6K-8.2K. Grid median ~21K.
 - Result: 0 qualifying reels in the last 7 days.
+
+### @sophiasaharalatex — COMPLETE (15 tiles loaded)
+- No tile at 150K+. Max 27.8K. Median ~15K. Newest tiles (Dh*) 1.6K-7.1K.
+- Result: 0 qualifying reels.
