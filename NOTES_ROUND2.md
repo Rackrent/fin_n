@@ -119,3 +119,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 ## Batch 4 (from lady_diyosa)
 - lady_diyosa dialog following: midnight_mortuary, codeymoonsun, obey_lexy_noir, missyvanlicks, shadow.of.the.queen, goddess_spectacle, ilona.bogdane, bria_lestrange, ranya.murell.designs, hensior.noir, miss.kitty.shanti, ontheedge.club.
 - Niche-looking (to check): obey_lexy_noir, goddess_spectacle, bria_lestrange, missyvanlicks, miss.kitty.shanti.
+- obey_lexy_noir (NEW, from lady_diyosa): 12 tiles, median 2.7K, 150K+ none. 0 qualifying.
