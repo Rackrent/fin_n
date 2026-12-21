@@ -239,3 +239,5 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @itstinaalady — done. grid median 1.2K, 150K+ none. 0 qualifying.
 ### @sknyadesar — UNAVAILABLE.
 ### @goddkimi — done. grid median 99.9K. 150K+ all OUT: DgUqBKVRVxP 607K (29 Nov), DgS6xOKR92v 203K (29 Nov), DgP7JVexGUA 174K (27 Nov), DgOYamgR0NU 162K (27 Nov), DgNV6fmRfio 306K (26 Nov). 0 qualifying.
+
+### @misscourtneyuk — done (earlier pass left its 150K+ tiles undated; now dated). grid median not computed (12 tiles). 150K+ all OUT: DgZUP0TIZOI 209K (1 Dec 2026), DG8pfy5sLlF 1.0M (8 Mar 2025), DE9Wh3vsZEb 1.8M (18 Jan 2025), C95I-PWM75Z 1.2M (26 Jul 2024). 0 qualifying.
