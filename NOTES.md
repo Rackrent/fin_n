@@ -76,3 +76,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - 150K+ tiles: DeIPLzlMxbm 200K (pub 2026-10-05, out), DeHqFGzsxWV 188K (pub 2026-10-05, out).
 - Grid max otherwise ~124K. Newest tiles (Dg*) 12K-54K.
 - Result: 0 qualifying reels in the last 7 days.
+
+### @thehouseofsinn — COMPLETE (15 tiles)
+- No tile at 150K+. Top tiles 22-44K. Median ~20K.
+- Result: 0 qualifying reels.
