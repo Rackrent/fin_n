@@ -21,3 +21,15 @@ Audience: men 25-45, US.
 
 ## Findings (daily)
 _None yet._
+
+## Log — 2026-12-21 (browser: Browser 1, Mac)
+
+### @darknmist (scan of /reels/ grid, top 12 tiles read from DOM)
+Grid view counts = "live DOM read" (grid overlay). Dates = "reel page <time datetime>".
+- DcTm7aVTgxA | grid 675k | published 2026-08-21 | ~4 months old → discard (not last 7 days)
+- DcDHrNuTprY | grid 337k | published 2026-08-15 | discard
+- Dcj-4QWzzDs | grid 238k | published 2026-08-27 | discard
+- DbqpTQpzpNp | grid 776k | published 2026-08-05 | discard. NOTE: reel page showed 23.6k views, which does not match the 776k grid tile. Mismatch unresolved; grid-to-reel mapping needs checking.
+- Dbv2gQOzuDv | grid 214k | not yet checked
+- Tiles 1-12 are all older than 7 days or not checked. Newest-dated candidates not found in top 12.
+- Next: check the most recent shortcodes (Dg* range) for darknmist.
