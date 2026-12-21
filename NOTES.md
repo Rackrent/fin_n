@@ -230,3 +230,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @missisabellamay — done. grid median 22.7K, 150K+: none. 0 qualifying.
 ### @misslupanoir — done. grid median 6.8K, 150K+: none. 0 qualifying.
 ### @missmonicaworldd — done. grid median 10.9K. 150K+ all OUT: DaT1IK_oNHF 1.1M (3 Jul), DZQ4YcSIMyq 660K (7 Jun), DY9kbmFIqVp 417K (30 May). 0 qualifying.
+
+### @missolga_mood25 — done. grid median 3.0K. 150K+: DYM8LZDIhky 2.9M, dated 11 May (OUT). 0 qualifying.
+### @stepmomhomealone — done. grid median 561, 150K+: none. 0 qualifying.
+### @stephadaviess — 12 tiles, but view counts NOT VISIBLE in the grid text; no 150K+ read. Needs a re-check later (not counted as qualifying).
