@@ -169,3 +169,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @larah_loves_latex — scanned (15 tiles). None at 150K+.
 ### @latex.olesya — scanned (2 tiles only). None at 150K+.
 ### @latex.temptress — scanned (3 tiles). 150K+: DJ6WHb5i4SX 293K (post 21 May 2025, OUT). Result: 0 qualifying.
+
+### @latexcrazy — scanned (15 tiles). None at 150K+.
+### @latexthrowback_ — scanned (12 tiles). 150K+: DgQWqxgx7kI 206K (post 28 November, OUT); DeuHHSxt_op 164K (post 20 October, OUT); DdhXae1MJRo 812K (post 21 September, OUT). Result: 0 qualifying.
