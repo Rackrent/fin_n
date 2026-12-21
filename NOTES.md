@@ -176,3 +176,8 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @leather.annet — scanning (15 tiles). 150K+: DhFPwrGIzcT 165K.
 - **CANDIDATE (in window):** https://www.instagram.com/leather.annet/reel/DhFPwrGIzcT/ — 165K views (grid overlay, live DOM), post time 2026-12-18 19:32 UTC (about 2.5 days before scan), 1,739 likes, 16 comments, 35 shares, 115 saves (reel page). No caption text visible in the page read.
 - Baseline to compute next.
+
+### @leather.annet — COMPLETE (12 tiles)
+- Grid baseline (live DOM): median 3,569 views. Other 11 tiles range 1,487 to 4,136. Candidate 165K is about 46x the median.
+- WINNER #2: https://www.instagram.com/leather.annet/reel/DhFPwrGIzcT/ — 165K views (grid), posted 2026-12-18 19:32 UTC, 1,739 likes, 16 comments, 35 shares, 115 saves. Not watched: the video could not be played here, so hook and structure are not verified.
+- Note: this is a single breakout reel on a low-view account, not a creator with a steady 150K+ pattern.
