@@ -134,3 +134,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @lady_perse_ — UNAVAILABLE
 ### @ladykaty420 — scanned (15 tiles). None at 150K+.
 ### @ladylexiofficial — scanned (12 tiles). 150K+: Dg2zFfOgHgL 169K (collab, post 12 December, OUT); Dcy_idXqQk3 400K (post 3 September, OUT); Dcdb59iqweZ 562K (post 25 August, OUT). Result: 0 qualifying.
+
+### @ladylonglegsx — scanning (12 tiles). 150K+ tiles: DhAt8LOMqRu 573K, Dg40aJZsKQK 350K, Dg0FNZWNn_t 284K, DgwrV1BMYCD 348K, Dgr2keQMCy7 237K, DgpCl2XspyA 270K, DgiW-Tdso_c 1.2M.
+- **CANDIDATE (in window):** https://www.instagram.com/ladylonglegsx/reel/DhAt8LOMqRu/ — 573K views (grid overlay, live DOM), post time 2026-12-16 13:32 UTC (about 4.7 days before scan), 3,913 likes, 68 comments, 77 shares, 101 saves (reel page). Caption: "On ya bike mate #reel #viralpost".
+- Still to date: Dg40aJZsKQK, Dg0FNZWNn_t, DgwrV1BMYCD, Dgr2keQMCy7, DgpCl2XspyA, DgiW-Tdso_c.
