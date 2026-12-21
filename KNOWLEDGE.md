@@ -57,3 +57,12 @@ Built from per-creator logs in NOTES.md. Update after each creator.
 ## Correction (2026-12-21 12:27 IST)
 - ladylonglegsx and misscass2025 are NOT findom niche per user. Remove from niche winners.
 - Remaining niche winner: leather.annet (DhFPwrGIzcT, 165K, 18 Dec, latex niche).
+
+## Round 2 summary (2026-12-21, up to 13:16 IST)
+- Method: following list read from the profile dialog (the /following/ URL is invalid). Outlier test: 150K+ in last 7 days AND clearly above creator's grid median. Dates from reel-page time element. Views from grid.
+- Accounts checked this round (following pass + outlier check): about 30, logged per creator in NOTES_ROUND2.md.
+- Niche winners: none in round 2.
+- Off-niche in-window outliers (flagged, not counted): goddess_spectacle DhA4s6Eztiq (206K, 17 Dec, sponsored bag promo, ~4x median).
+- Borderline: layceekatebale Dg_JPdex4Rc (265K, 15 Dec, ~1.5x median). Not counted.
+- New niche handles added to data/handles_findom.txt: 13 in round 2 batch 1 plus latex candidates and others from goddess_marri_, goddess_mitsuki, goddess_xena_, ktdomsyou, lady_diyosa.
+- Open: angel.inezbalina and stephadaviess (views not visible). darknmist 776K vs 23.6K discrepancy unresolved. miss.kitty.shanti and the rest of the handle file not yet checked.
