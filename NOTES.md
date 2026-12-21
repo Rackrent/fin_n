@@ -151,3 +151,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @queennoire.rouge — UNAVAILABLE
 ### @saradomsyou — UNAVAILABLE
 ### @the.goddess.kara — scanned (15 tiles). None at 150K+.
+
+### @the.goddesskara — scanned (15 tiles). None at 150K+.
+### @thegoddessmilana — UNAVAILABLE
+### @theprincessofwasiaa — scanned (14 tiles). 150K+: DU1kQfhDbBL 333K (post 17 February, OUT). Result: 0 qualifying.
