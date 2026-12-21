@@ -214,3 +214,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @miss.vampy — scanned (15 tiles). None at 150K+.
 ### @miss__nyu — scanned (15 tiles). 150K+ all OUT: De_idG7gysj 517K (29 Oct), Dewe_xngrlb 272K (21 Oct). Result: 0 qualifying.
+
+### @miss_nyu — UNAVAILABLE
+### @miss_gonegirl86 — scanned (15 tiles). None at 150K+.
+### @miss_s_maxwell — scanned (15 tiles). None at 150K+.
