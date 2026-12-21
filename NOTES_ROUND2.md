@@ -120,3 +120,7 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - lady_diyosa dialog following: midnight_mortuary, codeymoonsun, obey_lexy_noir, missyvanlicks, shadow.of.the.queen, goddess_spectacle, ilona.bogdane, bria_lestrange, ranya.murell.designs, hensior.noir, miss.kitty.shanti, ontheedge.club.
 - Niche-looking (to check): obey_lexy_noir, goddess_spectacle, bria_lestrange, missyvanlicks, miss.kitty.shanti.
 - obey_lexy_noir (NEW, from lady_diyosa): 12 tiles, median 2.7K, 150K+ none. 0 qualifying.
+- goddess_spectacle (NEW, from lady_diyosa): 12 tiles, median 50.2K. 150K+ tiles:
+  - DhA4s6Eztiq 206K, 17 Dec 2026 13:58 UTC (~3.7 days, IN WINDOW), ~4.1x creator median 50.2K, CLEARLY ABOVE USUAL. Caption: "Bag by @badism_official, 10% off with a code SPECTACLE, #fyp #explore #comedy #relatable #couplegoals". Engagement (reel page): 4,775 likes, 103 comments, 109 shares, 2,014 saves. Content is a SPONSORED BAG PROMO with comedy hashtags: OFF-NICHE (not findom/latex). Not watched.
+  - Df3N_BPtbZF 1.3M (19 Nov 2026, OUT). DeJ0xEKtFWV 1.0M (6 Oct 2026, OUT). Dbf2LOEtkbj 673K (4 Aug 2026, OUT).
+  - Result: 1 in-window outlier, OFF-NICHE (sponsored promo). Flagged, not counted as niche winner.
