@@ -51,3 +51,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - nasti.black_ (NEW): 12 tiles, median 1.9K. 150K+: DYpAdo0u2M_ 677K (22 May, OUT), DYiAbmXRkJT 250K (20 May, OUT). 0 qualifying.
 - Not checked yet: annaxdelyla, love_g.n, miluskaprsic, mojechwile2, lady_hoda777.
 - annaxdelyla (NEW, from goddess_lena_official): 12 tiles, median 95.1K. 150K+: DgxxvkUIEsn 162K (10 Dec 2026, ~11 days, OUT), DO_fnGajNUl 241K (24 Sep 2025, OUT), DNnEFZhMW_P 303K (21 Aug 2025, OUT). 0 qualifying.
+- lady_hoda777 (NEW, from goddess_lena_official): 12 tiles, median 145K. 150K+ all OUT: DfZ1dzgIsTm 447K (13 Nov), De9P5fai5Dh 387K (2 Nov), De2IgDCCfbM 182K (23 Oct), DeZ5SH6iRQU 245K (14 Oct), DeUk3luifrX 502K (12 Oct). 0 qualifying.
