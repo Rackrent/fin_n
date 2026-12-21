@@ -194,3 +194,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @demonessvesper — scanned (15 tiles). None at 150K+.
 ### @the.bitchstress — scanned (12 tiles). 150K+: DeNKAAYqttc 165K (8 Oct, OUT); Dapw6nVqV6W 445K (11 Jul, OUT); DXSYv_qCsLe 335K (19 Apr, OUT); DW4HCzFikIX 201K (8 Apr, OUT). Result: 0 qualifying.
+
+### @ms.emelia — scanning (12 tiles). 150K+ tiles: 11 of 12.
+- IN WINDOW but OFF-NICHE: https://www.instagram.com/ms.emelia/reel/DhE1T6Mxrfv/ — 455K views (grid), post 2026-12-18 03:59 UTC (3 days), 14.4K likes, 193 comments, 124 shares, 230 saves (reel page). Content is a car-giveaway promo (Corvette + 10,000 cash, HartfordRacing.com), not findom/latex. Flag: off-niche; numeric criteria met.
+- Remaining 150K+ tiles to date: Dg8Q49ETaPs 10.1M, Dgs24_dhfnR 1.3M, DgfpNrusWKO 237K, DgaoXqgx42F 1.8M, Df0eGjzxwWK 972K, DfvZl3rvc4n 824K, Dfho7w8xzeY 640K, DSG5saKEUxB 43M, C5ycyLoL1dZ 32M, C3gOHbbPuvs 39.8M.
