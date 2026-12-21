@@ -68,3 +68,10 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - evie.zur (NEW): 0 reels (no reels grid). 0 qualifying.
 - marrishows (NEW): 12 tiles, median 19.1K, 150K+ none. 0 qualifying.
 - Still to check from goddess_marri_: marri_links, angel.inezbalina, rachellekhloe__.
+- marri_links (NEW): 12 tiles, median 1.3K, 150K+ none. 0 qualifying.
+- angel.inezbalina (NEW): 12 tiles, VIEWS NOT VISIBLE (no readable counts). Needs re-check.
+- rachellekhloe__ (NEW, similar to rachellekhloe in list): 12 tiles, grid median 282K. 150K+ tiles:
+  - Dg-1L38xNbp 242K, posted 2026-12-16 15:54 UTC (~4.8 days, IN WINDOW), but BELOW this creator's median 282K, so NOT an outlier.
+  - Dgz4raQtuCj 176K (12 Dec, OUT). Dgf1wJAuKSh 282K (4 Dec, OUT). DgSTogQtpCK 417K (30 Nov, OUT). DgSSsw5N24x 538K (29 Nov, OUT).
+  - C-8JJJlNt38 3.2M (21 Aug 2024, OUT). C9FyD8PNaGi 2.4M (6 Jul 2024, OUT). C09qx9TsSre 1.4M (17 Dec 2023, OUT).
+  - 0 qualifying.
