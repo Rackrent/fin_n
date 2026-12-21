@@ -37,3 +37,19 @@ Built from per-creator logs in NOTES.md. Update after each creator.
 ## Open questions
 - Reconcile darknmist 776K grid value (DbqpTQpzpNp) with its reel page value of 23.6K.
 - The 93-handle list in data/handles_findom.txt has not been scanned yet. Only the 15 brief creators have been.
+
+## Status after full 93-handle pass (2026-12-21)
+- Winners (in window 7 days AND clearly above usual, all views from grid):
+  1. ladylonglegsx — DhAt8LOMqRu, 573K, posted 2026-12-16 (~4.7 days), usual median ~237K excl. candidate; recent tiles 50K–134K. Niche: findom/femdom-adjacent creator (on-niche).
+  2. leather.annet — DhFPwrGIzcT, 165K, posted 2026-12-18 (~2.5 days), usual median ~3.6K (about 46x). Latex (on-niche).
+  3. misscass2025 — DhFbxCjojOl, 164K, posted 2026-12-18 (~2.9 days), usual median ~50K (about 3x). Niche-adjacent (heels/footwear), not explicitly findom or latex.
+- Off-niche in-window 150K+ (flagged, not counted as niche winners): ms.emelia DhE1T6Mxrfv 455K (car giveaway promo), Dg8Q49ETaPs 10.1M (sponsored tire content); miss.romano_ Dg9ThX1Ioof 161K (gym).
+- Not watched: every winner. Video could not be played in this session.
+- Not visible (re-check needed): stephadaviess, rachellekhloe.
+- Unavailable/private: ruledbystassia, miyuukiyo, rubber_elf, itsviciousmuse, fetishladyelisa, its.mistress.seren, queennoire.rouge, saradomsyou, thegoddessmilana, lady_perse_, miss_nyu, ledergirl_ronjaa, sknyadesar, godess_rspct, victory.reign. Private: the.wicked.woman, goddess_marri.
+- Unresolved: darknmist DbqpTQpzpNp grid 776K vs reel page 23.6K.
+
+## Patterns (updated)
+- Qualifying in-window outliers are rare: 3 on-niche-or-adjacent out of ~80 scanned creators.
+- Most 150K+ hits cluster 1–4 months back; the in-window ones come from creators whose recent median is low (leather.annet, misscass2025), so a low baseline plus a spike is the strongest signal.
+- Shortcode prefixes do not predict date (e.g. Dg-prefix spans Nov–Dec 2025 and Nov 2026); always read the date from the reel page.
