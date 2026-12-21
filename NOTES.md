@@ -71,3 +71,8 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @sophiasaharalatex — COMPLETE (15 tiles loaded)
 - No tile at 150K+. Max 27.8K. Median ~15K. Newest tiles (Dh*) 1.6K-7.1K.
 - Result: 0 qualifying reels.
+
+### @unimpressed_mistress — COMPLETE (15 tiles)
+- 150K+ tiles: DeIPLzlMxbm 200K (pub 2026-10-05, out), DeHqFGzsxWV 188K (pub 2026-10-05, out).
+- Grid max otherwise ~124K. Newest tiles (Dg*) 12K-54K.
+- Result: 0 qualifying reels in the last 7 days.
