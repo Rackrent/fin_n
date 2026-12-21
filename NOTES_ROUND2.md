@@ -96,3 +96,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
   - Dgr6HYWoOfw 302K, 8 Dec (OUT). DgpHM2MRdm1 458K, 7 Dec (OUT). DgmpYspRDsT 171K, 6 Dec (OUT). Dgj8vTmxDdS 759K, 5 Dec (OUT).
   - 0 clear qualifying.
 - Not checked: foxyboots_official, thesecret365 (unclear niche), julcziaa, mindsetsprache (likely off-niche).
+- foxyboots_official (goddess_xena_ follow, not in handle file, unclear niche—footwear): 12 tiles, median 9.6K, 150K+ none. 0 qualifying. Not added to handle file (not findom/latex/femdom).
