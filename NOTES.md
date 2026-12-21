@@ -84,3 +84,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @libidex — COMPLETE (15 tiles)
 - No tile at 150K+. Top 32K. Newest tiles (Dh*) 7K.
 - Result: 0 qualifying reels.
+
+### @nurse.acasia — COMPLETE (15 tiles)
+- No tile at 150K+. Top 49K. Newest tiles 10K-13K.
+- Result: 0 qualifying reels.
