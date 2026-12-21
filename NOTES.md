@@ -138,3 +138,8 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @ladylonglegsx — scanning (12 tiles). 150K+ tiles: DhAt8LOMqRu 573K, Dg40aJZsKQK 350K, Dg0FNZWNn_t 284K, DgwrV1BMYCD 348K, Dgr2keQMCy7 237K, DgpCl2XspyA 270K, DgiW-Tdso_c 1.2M.
 - **CANDIDATE (in window):** https://www.instagram.com/ladylonglegsx/reel/DhAt8LOMqRu/ — 573K views (grid overlay, live DOM), post time 2026-12-16 13:32 UTC (about 4.7 days before scan), 3,913 likes, 68 comments, 77 shares, 101 saves (reel page). Caption: "On ya bike mate #reel #viralpost".
 - Still to date: Dg40aJZsKQK, Dg0FNZWNn_t, DgwrV1BMYCD, Dgr2keQMCy7, DgpCl2XspyA, DgiW-Tdso_c.
+
+### @ladylonglegsx — COMPLETE (12 tiles)
+- Grid baseline (live DOM): median 270K including the candidate; 237K excluding it. Recent Dh-range tiles: 134K, 75K, 50K. Candidate 573K is about 4 to 7x the recent baseline, so it counts as clearly above usual.
+- 150K+ tiles dated (reel-link <time>): DhAt8LOMqRu 573K 2026-12-16 13:32 UTC (IN WINDOW), Dg40aJZsKQK 350K 2026-12-13 (7.8 days, OUT), Dg0FNZWNn_t 285K 2026-12-11 (OUT), DgwrV1BMYCD 348K 2026-12-10 (OUT), Dgr2keQMCy7 237K 2026-12-08 (OUT), DgpCl2XspyA 270K 2026-12-07 (OUT), DgiW-Tdso_c 1.2M 2026-12-04 (OUT).
+- WINNER: DhAt8LOMqRu. Not watched: the reel video could not be played in this session, so hook, structure and beats are not verified. Caption and reel-page metrics only: caption "On ya bike mate #reel #viralpost", 3,913 likes, 68 comments, 77 shares, 101 saves, 32 comments from Facebook.
