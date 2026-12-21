@@ -185,3 +185,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @leathergirl.ronjaa — scanned (15 tiles). None at 150K+.
 ### @ledergirl_ronjaa — UNAVAILABLE
 ### @stunning_shiny_latex — scanned (15 tiles). None at 150K+.
+
+### @_miss.provocateur_ — scanned (9 tiles). 150K+: Daex7WTIizc 202K (post 7 July, OUT). Result: 0 qualifying.
+### @her_appetence — scanned (15 tiles). None at 150K+.
