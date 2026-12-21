@@ -119,3 +119,7 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @goddess_xena_ — scanned (15 tiles). None at 150K+.
 ### @goddesskiragold_backup — scanned (12 tiles). One 150K+ tile: DXjK6bVihlt 205K, a collab owned by @goddesskiragold_x, post date "25 April" (OUT). Result: 0 qualifying.
+
+### @goddesslaraknox — scanned (15 tiles). None at 150K+.
+### @its.mistress.seren — UNAVAILABLE
+### @jjayqueenishere — scanned (15 tiles). None at 150K+.
