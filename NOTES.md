@@ -116,3 +116,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @goddess_marri_ — scanned (15 tiles). None at 150K+.
 
 ### @goddess_mitsuki — scanned (15 tiles). One 150K+ tile: DgphFXTRS-h 154K, post date "7 December" (14 days old, OUT). Result: 0 qualifying.
+
+### @goddess_xena_ — scanned (15 tiles). None at 150K+.
+### @goddesskiragold_backup — scanned (12 tiles). One 150K+ tile: DXjK6bVihlt 205K, a collab owned by @goddesskiragold_x, post date "25 April" (OUT). Result: 0 qualifying.
