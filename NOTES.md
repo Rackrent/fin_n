@@ -53,3 +53,12 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 
 ### @ruledbystassia — UNAVAILABLE
 - instagram.com/ruledbystassia/reels/ shows "Sorry, this page isn't available" (removed, renamed or restricted). Check the handle list for a renamed account. Skipped.
+
+### @lilith.ltx — COMPLETE (15 tiles)
+- Grid median ~116K (all 15 tiles). 150K+ tiles and dates (reel page <time>):
+  - DglH6dFqBZ3 2.3M, 2026-12-05 (16 days old, out)
+  - Dg5NzncRMl8 294K, 2026-12-13 15:37 UTC (just outside 7 days)
+  - Dgx7B9hRs17 182K, 2026-12-10 (11 days, out)
+  - DgsxOMXq_9v 152K, 2026-12-08 (13 days, out)
+- Newest tiles (Dh*) under 60K.
+- Result: 0 qualifying reels in the last 7 days.
