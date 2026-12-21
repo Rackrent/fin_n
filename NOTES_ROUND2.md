@@ -75,3 +75,9 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
   - Dgz4raQtuCj 176K (12 Dec, OUT). Dgf1wJAuKSh 282K (4 Dec, OUT). DgSTogQtpCK 417K (30 Nov, OUT). DgSSsw5N24x 538K (29 Nov, OUT).
   - C-8JJJlNt38 3.2M (21 Aug 2024, OUT). C9FyD8PNaGi 2.4M (6 Jul 2024, OUT). C09qx9TsSre 1.4M (17 Dec 2023, OUT).
   - 0 qualifying.
+
+## goddess_mitsuki dialog (real following)
+- Visible: imskyethereal, siincerelyalexis, malwina.kubis15125, lacyloweee, skynina201, s1ncerelymariee, miss.vampy (in list), cherryyloveexo, selma_olssons, brookee.vnm, lucyy.parkerr, ccloclover.
+- siincerelyalexis (NEW): 0 reels, redirected to profile (no reels grid). 0 qualifying.
+- s1ncerelymariee (NEW): 12 tiles, median 3.7K, 150K+ none. 0 qualifying.
+- Not checked yet: imskyethereal, lacyloweee, cherryyloveexo, selma_olssons (niche-looking; maybe check).
