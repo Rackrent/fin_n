@@ -198,3 +198,4 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @ms.emelia — scanning (12 tiles). 150K+ tiles: 11 of 12.
 - IN WINDOW but OFF-NICHE: https://www.instagram.com/ms.emelia/reel/DhE1T6Mxrfv/ — 455K views (grid), post 2026-12-18 03:59 UTC (3 days), 14.4K likes, 193 comments, 124 shares, 230 saves (reel page). Content is a car-giveaway promo (Corvette + 10,000 cash, HartfordRacing.com), not findom/latex. Flag: off-niche; numeric criteria met.
 - Remaining 150K+ tiles to date: Dg8Q49ETaPs 10.1M, Dgs24_dhfnR 1.3M, DgfpNrusWKO 237K, DgaoXqgx42F 1.8M, Df0eGjzxwWK 972K, DfvZl3rvc4n 824K, Dfho7w8xzeY 640K, DSG5saKEUxB 43M, C5ycyLoL1dZ 32M, C3gOHbbPuvs 39.8M.
+- IN WINDOW but OFF-NICHE: https://www.instagram.com/ms.emelia/reel/Dg8Q49ETaPs/ — 10.1M views (grid), post 2026-12-14 20:02 UTC (6.4 days), 157K likes, 886 comments-ish, 1,555 shares, 3,037 saves (reel page). Sponsored tire-hack video (#GoodyearPartner). Off-niche.
