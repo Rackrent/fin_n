@@ -201,3 +201,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - IN WINDOW but OFF-NICHE: https://www.instagram.com/ms.emelia/reel/Dg8Q49ETaPs/ — 10.1M views (grid), post 2026-12-14 20:02 UTC (6.4 days), 157K likes, 886 comments-ish, 1,555 shares, 3,037 saves (reel page). Sponsored tire-hack video (#GoodyearPartner). Off-niche.
 - ms.emelia 150K+ tiles, all dated: Dgs24_dhfnR 1.3M (9 Dec, OUT); DgfpNrusWKO 237K (3 Dec, collab owned by appletv, OUT); DgaoXqgx42F 1.8M (2 Dec, OUT); Df0eGjzxwWK 972K (17 Nov, OUT); DfvZl3rvc4n 824K (15 Nov, OUT); Dfho7w8xzeY 640K (9 Nov, OUT); DSG5saKEUxB 43M (11 Dec 2025, OUT); C5ycyLoL1dZ 32M (15 Apr 2024, OUT); C3gOHbbPuvs 39.8M (19 Feb 2024, OUT).
 - ms.emelia summary: 2 in-window reels, both OFF-NICHE (car giveaway DhE1T6Mxrfv 455K; sponsored tire hack Dg8Q49ETaPs 10.1M). Usual baseline not computed yet; creator is mainstream automotive/lifestyle, not findom.
+
+### @ms.katerina_p — scanned (15 tiles). None at 150K+.
+### @ms_zoenoir — scanned (12 tiles). 150K+ all OUT: DZ4voKbKjyw 212K (22 June), DZub4QAIE33 165K (18 June), DZZ1SfAqmEd 215K (10 June), DZIeLs-q9Q1 163K (3 June). Result: 0 qualifying.
