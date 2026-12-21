@@ -211,3 +211,6 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - Still to date: Dg2XtiLhKxX, Dg1iLgpo7mP, DgwKeZ-ImZt.
 - miss.romano_ complete. Other 150K+ tiles dated OUT: Dg2XtiLhKxX 480K (12 Dec), Dg1iLgpo7mP 349K (12 Dec), DgwKeZ-ImZt 2.6M (10 Dec).
 - miss.romano_ summary: 1 in-window reel, off-niche (gym). Usual baseline not computed.
+
+### @miss.vampy — scanned (15 tiles). None at 150K+.
+### @miss__nyu — scanned (15 tiles). 150K+ all OUT: De_idG7gysj 517K (29 Oct), Dewe_xngrlb 272K (21 Oct). Result: 0 qualifying.
