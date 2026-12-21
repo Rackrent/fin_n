@@ -224,3 +224,5 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - misscass2025 complete. Grid baseline (12 tiles): median 59.9K incl. candidate; 50.4K excl. Recent tiles median ~39K. Candidate 164K ≈ 3 to 4x usual.
 - Other 150K+ tiles dated: Dg417eZoGY5 272K (13 Dec, 7.8 days, OUT), DFSP8p8IsYm 831K (26 Jan 2025, OUT).
 - RESULT: 1 in-window reel, clearly above usual, but NICHE-ADJACENT (heels/footwear; not explicitly findom/latex). Not watched.
+
+### @missdiananoir — done. 12 tiles, grid median 8.8K. 150K+ tiles: none. 0 qualifying.
