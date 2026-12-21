@@ -88,3 +88,10 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 ### @nurse.acasia — COMPLETE (15 tiles)
 - No tile at 150K+. Top 49K. Newest tiles 10K-13K.
 - Result: 0 qualifying reels.
+
+### Brief creators — status
+- miyuukiyo: UNAVAILABLE ("Sorry, this page isn't available")
+- rubber_elf: UNAVAILABLE
+- eva_oh: 0 posts (profile empty, 19 followers). Nothing to scan.
+- the.wicked.woman: PRIVATE (2 posts, follow required). Cannot read grid.
+- itsviciousmuse: UNAVAILABLE
