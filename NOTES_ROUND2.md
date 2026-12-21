@@ -58,3 +58,9 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 ## Handle file updated (2026-12-21 12:36 IST)
 - Added 13 niche handles to data/handles_findom.txt: latex.annet, femmeisgod, lady.slaya.boss, pink_dianaa, yourdutchgoddess, xdonnavalentina, nerezzauniverse, mrsavasteele, nasti.black_, annaxdelyla, lady_hoda777, love_g.n, miluskaprsic.
 - Not added (adjacent, feet/nail content): heelsofmine, mar_gotfeetoff, feetmodel_25, halanails.more.
+
+## goddess_marri_ dialog (real following, visible 12)
+- annaxdelyla (checked), missdiananoir (in list), tatix_miss (in list), evilqueenpriv (in list), rachellekhloe__ (similar to rachellekhloe, to check), fetishchateauu, evie.zur, marrishows, marri_links, angel.inezbalina, goddess_lyra, ladyroserayne.
+- goddess_lyra (NEW): 12 tiles, median 30.1K, 150K+ none. 0 qualifying.
+- ladyroserayne (NEW): 12 tiles, median 2.2K. 150K+: DZYn73aRXjH 358K (10 Jun 2026, OUT), DZWGD2pR_rZ 203K (9 Jun 2026, OUT). 0 qualifying.
+- Not checked yet: fetishchateauu, evie.zur, marrishows, marri_links, angel.inezbalina, rachellekhloe__.
