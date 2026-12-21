@@ -27,3 +27,11 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 
 ## Following pass (in handle-file order)
 - 1800dominatrix: following shows 1800prod (not niche, appears to be a production account), treasurewhisperer (off-niche). No new niche handles.
+
+## METHOD CORRECTION (2026-12-21 12:35 IST)
+- The /<handle>/following/ URL does NOT show the creator's real following list. It showed only the logged-in secondary account's own follows (treasurewhisperer, etc.). Results from it are INVALID, including 1800dominatrix (prod), anushdominates, domina_katyaa, and the leather.annet result (latex.annet).
+- Correct method: open the profile, click the "N following" link to open the dialog, then read the dialog's links synchronously.
+- Dialog read for domina_katyaa (47 following, ~12 loaded): goddess_marri_, dancinggabrielladev, yourdutchgoddess, missdiananoir, goddesslaraknox, ktdomsyou, femmeisgod, lady.slaya.boss, pink_dianaa, nerezzauniverse, xdonnavalentina, trailblaizerportraits.
+- Niche candidates NEW (not in handle file): femmeisgod, lady.slaya.boss, pink_dianaa, yourdutchgoddess, xdonnavalentina, nerezzauniverse. Not yet outlier-checked.
+- Already in handle file: goddess_marri_, goddesslaraknox, ktdomsyou, missdiananoir.
+- Likely off-niche: dancinggabrielladev, trailblaizerportraits (to confirm).
