@@ -45,3 +45,8 @@ Grid view counts = "live DOM read" (grid overlay). Dates = "reel page <time date
 150K+ grid tiles (live DOM read): CsW0oEWgMUR 2.3M, DU8WFlFigkO 752K, DRpFQKTjOqr 731K, DZZ6xqZq2DQ 710K, DZU0jbjqmEX 834K, Dba2DlWqkVY 518K, Daf29P6q0k_ 342K, DZdLAiJK8sw 303K, Da42guXKzba 270K, DakstukqdeU 281K, DaIqBsuK9Hs 225K, DYFCvu9KqhO 210K, DX9CZV-KRzq 217K, DYk-ounpaJg 200K, DZSRSGWqIij 194K, DZkXzobKLzX 169K, DcHMRMMNMAS 156K
 Dated so far: Daf29P6q0k_ = 2026-07-07 (not in last 7 days).
 Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles whose codes look recent.
+
+### @evilqueenpriv — COMPLETE (grid scrolled to bottom and back, 18+24 tiles seen)
+- 150K+ tiles (grid, live DOM): CsW0oEWgMUR 2.3M, DZU0jbjqmEX 834K, DU8WFlFigkO 752K, DRpFQKTjOqr 731K, Dba2DlWqkVY 518K, Daf29P6q0k_ 342K (dated 2026-07-07), DZdLAiJK8sw 303K, DakstukqdeU 281K, Da42guXKzba 270K, DaIqBsuK9Hs 225K, DX9CZV-KRzq 217K, DYFCvu9KqhO 210K, DYk-ounpaJg 200K, DffQsdkqLzH 195K, DZSRSGWqIij 194K, DZkXzobKLzX 169K, DfU1FFYNnIL 183K, De1rM33q912 159K, DcHMRMMNMAS 156K, DgIYPUEKe_2 153K (dated 2026-11-24)
+- Newest tiles (Dg/Dh range): highest DhLU8sWtzH_ 28.3K. Dg tiles under 150K.
+- Result: 0 qualifying reels in the last 7 days.
