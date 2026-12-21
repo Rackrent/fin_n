@@ -64,3 +64,7 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - goddess_lyra (NEW): 12 tiles, median 30.1K, 150K+ none. 0 qualifying.
 - ladyroserayne (NEW): 12 tiles, median 2.2K. 150K+: DZYn73aRXjH 358K (10 Jun 2026, OUT), DZWGD2pR_rZ 203K (9 Jun 2026, OUT). 0 qualifying.
 - Not checked yet: fetishchateauu, evie.zur, marrishows, marri_links, angel.inezbalina, rachellekhloe__.
+- fetishchateauu (NEW): 6 tiles, median 38.6K, 150K+ none. 0 qualifying.
+- evie.zur (NEW): 0 reels (no reels grid). 0 qualifying.
+- marrishows (NEW): 12 tiles, median 19.1K, 150K+ none. 0 qualifying.
+- Still to check from goddess_marri_: marri_links, angel.inezbalina, rachellekhloe__.
