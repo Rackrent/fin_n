@@ -95,3 +95,14 @@ Next: load newer tiles (no qualifying reel found yet), then date the 150K+ tiles
 - eva_oh: 0 posts (profile empty, 19 followers). Nothing to scan.
 - the.wicked.woman: PRIVATE (2 posts, follow required). Cannot read grid.
 - itsviciousmuse: UNAVAILABLE
+
+### METHOD CORRECTION (2026-12-21)
+- document.querySelector('time') returns the FIRST time element on the page, which is often a COMMENT (relative, e.g. "6 d"), not the post.
+- The post's own date is the absolute label under the engagement line (e.g. "12 December"), or a time element whose text is an absolute date.
+- Earlier exclusions still hold: a comment is always posted after its reel, so a comment older than 7 days means the reel is older too.
+- Earlier readings marked "in window" must be re-checked with the post date. None were marked in window so far.
+
+### @1800dominatrix — scanned (15 tiles)
+- 150K+ tiles: Dg2zFfOgHgL 169K (first time element 2026-12-14 was a comment; post label "12 December", i.e. 9 days old, OUT), DVbIsadgO3z 8.6M (older).
+- Newest tiles: DhJQPAsAYlP 30.8K, DhJNGZqy0j4 81.3K, DhDu7fughst 61.4K. Median around 70K.
+- Result: 0 qualifying reels in the last 7 days (pending re-check of the DhJ tiles if >150K; none are).
