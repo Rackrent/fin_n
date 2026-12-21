@@ -114,3 +114,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - sophiaxxsahara (NEW, from ktdomsyou): 12 tiles, median 3.6K. 150K+: DfaTuyKNj0F 208K (7 Nov 2026, OUT). 0 qualifying.
 - kayleigh.gibby (NEW, from ktdomsyou): 12 tiles, median 19.4K. 150K+: DdgxKhquuLe 1.0M (22 Sep 2026, OUT), DSFzPUTDNgW 786K (12 Dec 2025, OUT). 0 qualifying.
 - Batch 3 complete: latextemptressbackup, nancymiss25, sophiaxxsahara, kayleigh.gibby (4 accounts). Stopped at the 5-account limit only if a 5th is run.
+- lady_denight_official (5th of batch 3; dialog following): lis.manson, audi, marvel, avengers, taz_skylar, marvelstudios, starstableonline, formzee, dean.schneider, sal.setup, astrauss90, voxnoria. Mostly off-niche (Marvel, Audi, gaming). No new niche candidates. Own outlier check from round 1 stands (0 qualifying).
