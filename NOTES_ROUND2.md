@@ -138,3 +138,5 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 ## Feed scroll (2026-12-22)
 - Scrolled instagram.com/reels/ (one screen). Mostly general content. Findom-adjacent owners seen: xdonnavalentina (already in list), solelymalinajade (heels, adjacent, not added), cs.nyxnightshade (mdni, not findom, not added). Low yield; using the following-list method for the batch.
 - Batch size changed to 10 accounts per batch, per user request.
+- ltx.glvs.models (NEW, from ladykaty420): 12 tiles, median 3.0K, 150K+ none. 0 qualifying.
+- arianagrande124_latexlover (NEW, from ladykaty420): 0 reels (profile only). 0 qualifying.
