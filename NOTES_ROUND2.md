@@ -202,3 +202,5 @@ METHOD CORRECTION: on cross-posted reels the Sort Feed overlay shows two view nu
 - lolancls (NEW, 13.9K followers, creative portrait): 12 tiles, IG median 3.6K, newest 12 Dec, 150K+ none. 0 qualifying.
 - viktoriaa.shh (NEW, 9,474 followers, Ukrainian TikToker/shop, niche unclear, not added): 12 tiles, IG median 12.4K, newest 22 Dec, best in window DhNhuIiujbH 23.9K. 150K+ none. 0 qualifying.
 - ladymarkazi (CORRECTED with IG counts): median 38.9K (not 16.6K). In window DhGafnzIp6s 10.1K. OUT: Dg5FIT... 160K (13 Dec). Still 0 qualifying.
+- angel.inezbalina re-check: reel page overlay shows a single view count, 8.6K, for Dg-ngaaMSg9 (15 Dec 23:29 IST). 0 qualifying confirmed. Her grid median was read with the old parser.
+Batch 9 COMPLETE: 10 new accounts, 6 added.
