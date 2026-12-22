@@ -230,3 +230,4 @@ Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
 - goddessazizza (NEW, 15.1K followers, Berlin): 12 tiles, IG median 10.4K, newest 12 Nov. 150K+ none. 0 qualifying.
 - miss.rosi.riot (NEW, 3,634 followers, Germany, "Dominant energy"): 12 tiles, IG median 5.0K, newest 16 Dec: DhAmHEutLOC 1,287. 150K+ none. 0 qualifying.
 - missflora___ (NEW, 29.8K followers, Zurich): 12 tiles, IG median 12.9K, newest 15 Dec 18:24 IST (just out of window) 8,042. 150K+ none. 0 qualifying.
+- zaira.the.muse (NEW, 2,120 followers, "The aesthetics of d0minance"): 12 tiles, IG median 406, newest 9 Dec. 0 qualifying. Not added (very small).
