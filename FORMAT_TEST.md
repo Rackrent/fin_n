@@ -1,0 +1,22 @@
+# Format test, 22 Dec 2026
+Method: 47 reels on 5 grids. First 12 tiles each for vivienne_veinne, mis.tress.eb and 1800dominatrix, all 7 for missvenusrose, first 16 for leather.annet (covers seen for 12). Sorted by COVER IMAGE, views = Instagram grid count. In thousands.
+
+## A. Woman AND submissive both on the cover vs neither/solo
+| Account | With | Median | Without | Median | Ratio |
+|---|---|---|---|---|---|
+| vivienne_veinne | 38.3, 50.2, 50.4, 278, 373, 4000 | 164.2 | 18.7, 20.2, 20.2, 34.4, 35.5 | 20.2 | 8.1x |
+| mis.tress.eb | 18.1, 32.9, 226 | 32.9 | 13.3, 13.5, 13.8, 13.9, 14.5, 17.4 | 13.9 | 2.4x |
+| 1800dominatrix | 42, 71.2, 95.8, 8600 | 83.5 | 35.9, 37.1, 40.4, 57.7, 64.6, 75.4, 175 | 57.7 | 1.4x |
+Left out: vivienne DaQZGs1sDDp 52 (unclear), eb DhJCTNSuReM 4.5 and DhGuGDfy-TI 6.5 (bound man is the focus), eb DgGLp4ozVJl 7.7 (unclear), 1800 DhJQPAsAYlP 37.1 (lone curled figure).
+Exception: 1800 Dg2zFfOgHgL 175K has no submissive on the cover (five women in latex at a tea table).
+
+## B. Close-ups
+- missvenusrose heels: 13.5 (posted 22 Dec, <1 day old), 219, 277. Other reels: 1.7, 9.2, 9.9, 10.7.
+- leather.annet: zip close-up 167K, but a shorter edit of the same shoot (DhFQAF6oQFU, 8.8s vs 12.9s, posted 11h later) got 4.5K. Other close-ups 6.7K and 2.7K. Account median ~3.7K.
+- vivienne plain heel 35.5K, 1800 row of heels 75.4K: above their solo medians, not hits.
+
+## Re-cutting a hit
+vivienne re-cut the 4M staircase 8 months later: 373K. leather.annet re-cut 11 hours later: 4.5K.
+
+## Limits
+Small samples, 5 accounts picked because they had hits, sorted by eye with views known, covers not full videos, pinned hits included, ages differ, no audience-country data. Association, not proof.

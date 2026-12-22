@@ -256,3 +256,4 @@ Batch 11 COMPLETE: 10 new creator accounts, 8 added.
   - DPeYQi-jNXh: 216K likes, 2,160 comments, 8,382 reposts, 57.9K sends, 9.3s. PARTLY WATCHED (2 moments, muted): woman in red satin gown on a grand staircase with two masked people in black, white ropes/leashes toward camera. Audio Ella Fitzgerald "Ooo Baby Baby". Caption "with my darlings" + 2 tags. No on-screen text seen.
 - missvenusrose DbIqP8bIlqj: 10.8K likes, 46 comments, 637 reposts, 3,979 sends, 6.4s. PARTLY WATCHED (2 moments, muted): close-up of black stiletto heels and stockinged legs, no face, caption one rose emoji, original audio.
 Batch 12 COMPLETE: 10 accounts, 4 added, 1 dead handle replaced.
+- FORMAT TEST done, see FORMAT_TEST.md

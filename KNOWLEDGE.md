@@ -79,3 +79,5 @@ Pattern B "material close-up": no face, one fetish material/accessory in tight c
 - leather.annet DhFPwrGIzcT: 167.9K, 48x median, leather jacket zip (IN WINDOW winner, 18 Dec UTC)
 - missvenusrose DbIqP8bIlqj: 277K, 26x median, black stilettos and stockings (23 Jul, out of window)
 All partly watched and muted. Selected from hits only, no check of failed reels using the same formats, so these are hypotheses.
+
+Format test result: see FORMAT_TEST.md. Best supported: woman + submissive both on cover (3/3 accounts higher median); heel close-ups (1 account strong); leather close-up not repeatable so far.
