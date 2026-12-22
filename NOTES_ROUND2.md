@@ -283,3 +283,5 @@ Batch 13 COMPLETE: 10 accounts, 7 added. 0 new winners. RE-CHECK stacy.quartz Dh
 - thegoddessnovax (NEW, 2,046 followers, "Pro Simp Trainer"): 12 tiles, IG median 1.8K, newest 18 Dec: DhEOcY_vK11 1,266. 0 qualifying. Small, on-niche, added.
 - mavengoddess (NEW, 3,359 followers, Seattle, "Bratty Red Haired Princess"): 12 tiles, IG median 3.5K, newest 21 Aug. 150K+ none. 0 qualifying. Not added (small, inactive).
 - misslucidx (NEW, 12.3K followers, "mean psychologist of your dreams"): 1 reel, 27.6K, 27 Oct 2023. Not added (no recent reels).
+- goddessmontera (733 followers): 12 tiles, IG median 956, newest 23 Apr 2024. Inactive, not added.
+- veedomina: private profile. Skipped, not added.
