@@ -191,3 +191,5 @@ METHOD CORRECTION: short following lists are padded with "Suggested for you" acc
 
 ## Batch 9 (22 Dec 2026): more new accounts
 - **gblacklouise (NEW, 47.4K followers, Moscow, corset maker/creator): WINNER CANDIDATE DhCXe_aNiJW, IG 418K, posted 17 Dec 10:25 IST, 20x IG median 20.9K (12 tiles).** Others in window: DhFAxxqNqdJ 49.4K, Dg-0p83NBkz 10.3K, Dg-Yt48NmcA 20.9K. OUT: DWew-0DDdoO 929K (31 Mar), DXoFP5JDeex 161K (27 Apr).
+  - DhCXe_aNiJW verified on reel page: IG time 2026-12-17 04:55 UTC, 30.1K likes, 460 comments, 700 reposts, 21.5K sends. PARTLY WATCHED (3 moments of an 8.3s loop, muted): woman in silver sequin two-piece swaying to camera at low angle, no on-screen text seen, caption is one lip-bite emoji, "Original audio". Metrics QUALIFY; niche fit WEAK (glam/dance, no latex or domme theme). User to decide.
+- madame_d_didi (NEW, 10.8K followers): 12 tiles, IG median 21.8K, newest 21 Dec, best in window DgStqx8oRVp 67.2K (19 Dec, 3.1x). 150K+ none. 0 qualifying.
