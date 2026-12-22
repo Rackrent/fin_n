@@ -228,3 +228,5 @@ Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
 - mis.tress.eb (NEW, 13.8K followers, Los Angeles, "Female-led"): 12 tiles, IG median 13.9K, grid dates not visible, only one 150K+: Df0NhpGSvlZ 226K, OUT (IG time 2026-11-16 20:27 UTC). 0 qualifying. US femdom, top fit.
   - FORMAT REFERENCE Df0NhpGSvlZ: 16x median, 5,318 likes, 431 comments, 167 reposts, 6,524 sends, 7.3s. PARTLY WATCHED (2 moments, muted): woman in cream suit and corset by a hotel window, foot on the back of a shirtless man on all fours. Caption "Return to your natural, peaceful state." Original audio. No on-screen text seen. Same recipe as 1800dominatrix DVbIsadgO3z.
 - goddessazizza (NEW, 15.1K followers, Berlin): 12 tiles, IG median 10.4K, newest 12 Nov. 150K+ none. 0 qualifying.
+- miss.rosi.riot (NEW, 3,634 followers, Germany, "Dominant energy"): 12 tiles, IG median 5.0K, newest 16 Dec: DhAmHEutLOC 1,287. 150K+ none. 0 qualifying.
+- missflora___ (NEW, 29.8K followers, Zurich): 12 tiles, IG median 12.9K, newest 15 Dec 18:24 IST (just out of window) 8,042. 150K+ none. 0 qualifying.
