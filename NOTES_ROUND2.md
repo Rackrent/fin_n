@@ -221,3 +221,7 @@ Batch 9 COMPLETE: 9 new accounts, 6 added (kaoru_l_k not checked, moved to batch
 - WATCH DhJNGZqy0j4 (1800prod + 2 others, collab): 95.6K, IG time 2026-12-19 20:38 UTC, 5,642 likes, 147 comments, 223 reposts, 1,107 sends, 10.1s. PARTLY WATCHED (2 moments, muted): two women in black latex in a period room with a whip in foreground, a person on the floor. Audio Portishead "Humming". Under 150K.
 - NEXT LEADS (femdom, not yet checked): 1800prod, mis.tress.eb, lady_lorens82, latexmagic, latex.juliana, latex_fashion_design, simonolatex.
 Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
+
+## Batch 11 (22 Dec 2026): femdom accounts, window starts 15 Dec 22:04 IST
+- 1800dominatrix follows 289, 42 read: goddessvanessadotcom timwalker c.aaaitlyn xdonnavalentina pusik107 satine.laurent starrsiren the_code_berlin violet.lattee fftfftfftff admiringeverythingaroundme officialbethgibbons alicewhite.xx curatedbysofiaa zaira.the.muse auranuan fullblowncolour d.puskas_couture women_in_art__ lil.bathory miss.rosi.riot mara.ishername leoniiekristin felinefamine goddessazizza jane.levii hedda.doll missflora___ mis.tress.eb ladylexiofficial nyachty la_petite_mortem2 _beach_ball._ spookieshelbie dollydysonsonly mightbelou rickowensstoreberlin mchurt_official litlonn miss__nyu silkguillotine anndemeulemeester_official
+- 1800prod (NEW, 15.6K followers, Alice Liddell's studio, Berlin): 12 tiles, IG median 50.4K, newest 20 Dec. In window: DhJNGZqy0j4 95.6K (1.9x). OUT: DgDXTK1tSHs 264K (23 Nov). 0 qualifying.
