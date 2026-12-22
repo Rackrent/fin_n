@@ -81,3 +81,7 @@ Pattern B "material close-up": no face, one fetish material/accessory in tight c
 All partly watched and muted. Selected from hits only, no check of failed reels using the same formats, so these are hypotheses.
 
 Format test result: see FORMAT_TEST.md. Woman + submissive cover: higher median on 3/3 hand-picked accounts, but in the blind follow-up only 1 clear, 1 confounded, 1 no benefit. Heel close-ups: strong on 1 account. Leather close-up not repeatable so far.
+
+### Update after batch 13: two more formats (hypotheses)
+C "Story to camera": ineedvalentina DTRydUUiD6s, 277K, ~20x median, 80s, hook text "I found a submissive in the wild", captions (9 Jan 2026, out of window). Closest to actual findom.
+D "Laughing-at-you POV": stacy.quartz DhF6aXIzqS_, 120K, 4.6x median, 9s, group of women point at the viewer (20 Dec 2026, in window, still under 150K).
