@@ -161,3 +161,8 @@ METHOD: views + post date now read from the user's "Sort Feed" extension overlay
 - darknmist (re-check, RESOLVED): 12/12 read, median 85.7K, newest 16 Nov. DbqpTQpzpNp 776.5K is dated 5 Aug, OUT. 0 qualifying.
 - leather.annet (winner re-read): DhFPwrGIzcT now 167.9K (22 Dec, Sort Feed), median 3.5K, 48x. Still qualifies. Not watched.
 - fetishladyelisa: profile unavailable.
+- its.mistress.seren: profile unavailable (same as round 1).
+- jjayqueenishere: 12/12 read, median 6.1K, newest 9 Dec. 0 qualifying.
+- ladymarkazi (first check ever): 12/12 read, median 16.6K, 150K+ none. In window: DhGafnzIp6s 3.3K (19 Dec). 0 qualifying.
+- livasoley.goddess (first check ever): 5/5 read, 5,141 followers, median 9.0K, newest 19 Nov. 0 qualifying.
+- unimpressed_mistress: 12/12 read, median 50.7K, newest 27 Nov, 150K+ none in first 12. 0 qualifying.
