@@ -219,7 +219,7 @@ Batch 9 COMPLETE: 9 new accounts, 6 added (kaoru_l_k not checked, moved to batch
 - leggings.on.my.mind (NEW, 92.7K followers, leggings page): 12 tiles, IG median 17.1K, newest 29 Oct. 150K+ none. 0 qualifying. Not added (inactive on reels).
 - FORMAT REFERENCE (OUT of window) 1800dominatrix DVbIsadgO3z: overlay 8.7M / grid 8.6M, posted 2026-03-06 08:11 UTC, 113K likes, 1,899 comments, 4,114 reposts, 178K sends, 7.0s. PARTLY WATCHED (3 moments, muted): filmed from above in a marble hall, woman in black coat with a crop/cane walks behind a figure in black crawling on all fours. No on-screen text seen. Caption "Do you wish you were more than watching?" Audio: Vivaldi "Winter" version. Comments include on-target submissive replies.
 - WATCH DhJNGZqy0j4 (1800prod + 2 others, collab): 95.6K, IG time 2026-12-19 20:38 UTC, 5,642 likes, 147 comments, 223 reposts, 1,107 sends, 10.1s. PARTLY WATCHED (2 moments, muted): two women in black latex in a period room with a whip in foreground, a person on the floor. Audio Portishead "Humming". Under 150K.
-- NEXT LEADS (femdom, not yet checked): 1800prod, mis.tress.eb, lady_lorens82, latexmagic, latex.juliana, latex_fashion_design, simonolatex.
+- NEXT LEADS (femdom, not yet checked): 1800prod, mis.tress.eb, latexmagic, latex.juliana, latex_fashion_design, simonolatex.
 Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
 
 ## Batch 11 (22 Dec 2026): femdom accounts, window starts 15 Dec 22:04 IST
@@ -233,3 +233,8 @@ Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
 - zaira.the.muse (NEW, 2,120 followers, "The aesthetics of d0minance"): 12 tiles, IG median 406, newest 9 Dec. 0 qualifying. Not added (very small).
 - lil.bathory (NEW, 48.1K followers, alt model, niche unclear): 12 tiles, IG median 119K, newest 28 Jul 2026 (inactive). 150K+ OUT: DamB4WyJzS2 230K (10 Jul), DXigCIkjyCP 225K (25 Apr). 0 qualifying. Not added.
 - satine.laurent (NEW, 12.7K followers, New York, "psychology of power, desire & intimacy"): 12 tiles, IG median 5.6K, newest 22 Dec, best in window DhI9iQgxH05 7,115. 150K+ none. 0 qualifying. US femdom, added.
+- hedda.ds (NEW, 16.7K followers, Berlin, main account): 12 tiles, IG median 49.1K, newest 3 Dec. 150K+ OUT: DUVQkv3jRlP 309K (4 Feb). 0 qualifying.
+- hedda.doll (NEW, 8,168 followers, backup of hedda.ds): 12 tiles, IG median 33.2K, newest 10 Dec. 150K+ none. 0 qualifying.
+- One lead (a commenter) turned out to be a private person, not a creator. Dropped.
+- FORMAT PATTERN (2 independent accounts, both OUT of window): ~7s single shot, one clothed dominant woman, a person on all fours beneath/in front of her, luxury interior, no text seen on screen, one calm caption line addressed to the viewer. 1800dominatrix DVbIsadgO3z 8.6M; mis.tress.eb Df0NhpGSvlZ 226K (16x). Two examples only: a hypothesis, not proof.
+Batch 11 COMPLETE: 10 new creator accounts, 8 added.

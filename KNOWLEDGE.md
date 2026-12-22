@@ -66,3 +66,9 @@ Built from per-creator logs in NOTES.md. Update after each creator.
 - Borderline: layceekatebale Dg_JPdex4Rc (265K, 15 Dec, ~1.5x median). Not counted.
 - New niche handles added to data/handles_findom.txt: 13 in round 2 batch 1 plus latex candidates and others from goddess_marri_, goddess_mitsuki, goddess_xena_, ktdomsyou, lady_diyosa.
 - Open: angel.inezbalina and stephadaviess (views not visible). darknmist 776K vs 23.6K discrepancy unresolved. miss.kitty.shanti and the rest of the handle file not yet checked.
+
+## Format pattern to track (added 22 Dec 2026)
+~7 second single shot: one clothed dominant woman, a person on all fours, luxury interior, no on-screen text seen, one calm caption line addressed to the viewer.
+- 1800dominatrix DVbIsadgO3z: 8.6M, 178K sends, 6 Mar 2026 (out of window)
+- mis.tress.eb Df0NhpGSvlZ: 226K, 16x median, 6,524 sends, 16 Nov 2026 UTC (out of window)
+Based on two reels, each partly watched. Treat as a hypothesis.
