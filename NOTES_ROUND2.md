@@ -166,3 +166,7 @@ METHOD: views + post date now read from the user's "Sort Feed" extension overlay
 - ladymarkazi (first check ever): 12/12 read, median 16.6K, 150K+ none. In window: DhGafnzIp6s 3.3K (19 Dec). 0 qualifying.
 - livasoley.goddess (first check ever): 5/5 read, 5,141 followers, median 9.0K, newest 19 Nov. 0 qualifying.
 - unimpressed_mistress: 12/12 read, median 50.7K, newest 27 Nov, 150K+ none in first 12. 0 qualifying.
+- goddkimi: 12 tiles, IG median 100K, newest 18 Dec. In window: DhECRu_RckX IG 1,309. 150K+ all OUT (26-29 Nov), top DgUqBKVRVxP IG 613K / Sort Feed 292.4K. 0 qualifying.
+- latexthrowback_: 16 tiles, IG median 17.2K, newest 21 Dec. Best in window: DhAKmRGMTXA IG 82.5K (16 Dec), 4.8x median, below 150K. WATCH. 150K+ all OUT: DgQWqxgx7kI 208K (28 Nov), DeuHHSxt_op 164K (20 Oct), DdhXae1MJRo 813K (21 Sep). 0 qualifying.
+- the.bitchstress: 12 tiles, IG median 94.9K, newest 12 Oct. 150K+ all OUT. 0 qualifying.
+METHOD NOTE: Instagram's grid count (IG) and Sort Feed's count (SF) usually match, but IG can be much higher (goddkimi 613K vs 292.4K; cause unknown). Judge on IG; flag if either passes 150K. Accounts earlier in batch 7 were read from SF only; their in-window reels were 8.6K or less.
