@@ -249,3 +249,5 @@ Batch 11 COMPLETE: 10 new creator accounts, 8 added.
 - lady_perse__ (two underscores, 123K followers, "Lady Perse"): likely the current handle of the dead lady_perse_ entry (same name, one extra underscore; not confirmed as the same person). 12 tiles, IG median 42K, newest 2 Dec. 150K+ OUT: Dfr5TM7sUHH 165K (13 Nov). 0 qualifying. Replaces lady_perse_ in the handle file.
 - missvenusrose (NEW, 7,376 followers, Sydney): 7 tiles, IG median 10.7K, newest 22 Dec: DhO0F16o0OV 13.4K. 150K+ OUT: DbIqP8bIlqj 277K (23 Jul, 26x), DdOdPaWzm8y 219K (13 Sep, 20x). 0 qualifying.
 - praytosaintstella (NEW, 21K followers, LA, "Iconic M!stress"): 12 tiles, IG median 5.5K, dates read on 4 (newest of those 18 Nov). 150K+ none in 12. 0 qualifying.
+- miss.kay.love (217 followers): 4 posts, no reels. Not added.
+- missjaiya (NEW, 55K followers, intimacy education brand): 12 tiles, IG median 15.8K, newest 13 Nov. 150K+ OUT: DbbHVsbhujT 629K (30 Jul), DY-AijwBy4J 228K (30 May). OFF-NICHE, not added. 0 qualifying.
