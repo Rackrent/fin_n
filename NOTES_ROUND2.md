@@ -281,3 +281,5 @@ Batch 13 COMPLETE: 10 accounts, 7 added. 0 new winners. RE-CHECK stacy.quartz Dh
 - karinasmoney (NEW, 80.7K followers, model/DJ): 12 tiles, IG median 23.8K, newest 21 Dec: DhNciE4ofwb 5,134. 150K+ none. 0 qualifying.
 - thank.you.empress (NEW, 22.4K followers, Jazmin Wu, "lover of simps"): 12 tiles, IG median 11K, newest 23 Nov. 150K+ OUT: C7HW5xEg_Hj 1.6M (18 May 2024), C7Rrh1tAZg6 171K (22 May 2024). 0 qualifying.
 - thegoddessnovax (NEW, 2,046 followers, "Pro Simp Trainer"): 12 tiles, IG median 1.8K, newest 18 Dec: DhEOcY_vK11 1,266. 0 qualifying. Small, on-niche, added.
+- mavengoddess (NEW, 3,359 followers, Seattle, "Bratty Red Haired Princess"): 12 tiles, IG median 3.5K, newest 21 Aug. 150K+ none. 0 qualifying. Not added (small, inactive).
+- misslucidx (NEW, 12.3K followers, "mean psychologist of your dreams"): 1 reel, 27.6K, 27 Oct 2023. Not added (no recent reels).
