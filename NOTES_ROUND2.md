@@ -131,3 +131,5 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - miss.kitty.shanti (handle file): 12 tiles, median 182K. 150K+ all OUT (dates from reel pages): DH6pXBCsFd6 756K (2 Apr 2025), DHDWpFUsn0O 182K (11 Mar 2025), DFfFTEdM25A 235K (31 Jan 2025), DD5k4oJK3qC 2.3M (23 Dec 2024), DB-nBLBNFVr 10.2M (5 Nov 2024), DA8jlZmtxYI 470K (10 Oct 2024). 0 qualifying.
 - ladykaty420 (handle file; dialog following): chiara_in_leather, jordan_dynamite_69, arianagrande124_latexlover, rubiavixxen, vangelisdeparis, xamazon.eve, sophiasaharalatex (in list), byhoopsy, audi, roxyvalelatex, ltx.glvs.models, latex.gallery_.
 - Niche candidates to check: roxyvalelatex, latex.gallery_, chiara_in_leather, ltx.glvs.models, arianagrande124_latexlover.
+- roxyvalelatex (NEW, from ladykaty420): 1 tile, median 254, 150K+ none. 0 qualifying.
+- latex.gallery_ (NEW, from ladykaty420): 4 tiles, median 454, 150K+ none. 0 qualifying.
