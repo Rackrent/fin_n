@@ -287,3 +287,5 @@ Batch 13 COMPLETE: 10 accounts, 7 added. 0 new winners. RE-CHECK stacy.quartz Dh
 - veedomina: private profile. Skipped, not added.
 - praisepandora: private profile. Skipped, not added.
 - missroperxx (NEW, 49K followers, chyrpe brand ambassador): 12 tiles, IG median 12K, newest 22 Dec, best in window Dg_LG-eID5M 7,936. 150K+ OUT: Ddm0HNWIyck 175K (23 Sep, 14.6x). 0 qualifying.
+- domina_snow (NEW, 56.6K followers, Goddess Alexandra Snow, femdom educator): 12 tiles, IG median 19.3K, newest 9 Dec. 150K+ none. 0 qualifying.
+- themissgingerr (NEW, 16.2K followers, "Longtime Femdom"): 11 tiles, IG median 34.8K, newest 3 Dec. 150K+ none. 0 qualifying.
