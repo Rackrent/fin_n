@@ -285,3 +285,5 @@ Batch 13 COMPLETE: 10 accounts, 7 added. 0 new winners. RE-CHECK stacy.quartz Dh
 - misslucidx (NEW, 12.3K followers, "mean psychologist of your dreams"): 1 reel, 27.6K, 27 Oct 2023. Not added (no recent reels).
 - goddessmontera (733 followers): 12 tiles, IG median 956, newest 23 Apr 2024. Inactive, not added.
 - veedomina: private profile. Skipped, not added.
+- praisepandora: private profile. Skipped, not added.
+- missroperxx (NEW, 49K followers, chyrpe brand ambassador): 12 tiles, IG median 12K, newest 22 Dec, best in window Dg_LG-eID5M 7,936. 150K+ OUT: Ddm0HNWIyck 175K (23 Sep, 14.6x). 0 qualifying.
