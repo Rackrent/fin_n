@@ -72,3 +72,10 @@ Built from per-creator logs in NOTES.md. Update after each creator.
 - 1800dominatrix DVbIsadgO3z: 8.6M, 178K sends, 6 Mar 2026 (out of window)
 - mis.tress.eb Df0NhpGSvlZ: 226K, 16x median, 6,524 sends, 16 Nov 2026 UTC (out of window)
 Based on two reels, each partly watched. Treat as a hypothesis.
+
+### Update after batch 12
+Pattern A "elegant control scene" now has 3 examples: add vivienne_veinne DPeYQi-jNXh, 4M, 9.3s, red gown, masked submissives on leashes, staircase, classic song (6 Oct 2025).
+Pattern B "material close-up": no face, one fetish material/accessory in tight close-up, little or no caption, original audio, 6-13s.
+- leather.annet DhFPwrGIzcT: 167.9K, 48x median, leather jacket zip (IN WINDOW winner, 18 Dec UTC)
+- missvenusrose DbIqP8bIlqj: 277K, 26x median, black stilettos and stockings (23 Jul, out of window)
+All partly watched and muted. Selected from hits only, no check of failed reels using the same formats, so these are hypotheses.

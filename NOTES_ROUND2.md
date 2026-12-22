@@ -251,3 +251,8 @@ Batch 11 COMPLETE: 10 new creator accounts, 8 added.
 - praytosaintstella (NEW, 21K followers, LA, "Iconic M!stress"): 12 tiles, IG median 5.5K, dates read on 4 (newest of those 18 Nov). 150K+ none in 12. 0 qualifying.
 - miss.kay.love (217 followers): 4 posts, no reels. Not added.
 - missjaiya (NEW, 55K followers, intimacy education brand): 12 tiles, IG median 15.8K, newest 13 Nov. 150K+ OUT: DbbHVsbhujT 629K (30 Jul), DY-AijwBy4J 228K (30 May). OFF-NICHE, not added. 0 qualifying.
+- missmaggiepeach (NEW, 1,433 followers, Toronto): 12 tiles, IG median 8.4K, newest 19 Nov. 150K+ OUT: Dba_0XYOFM1 328K (30 Jul) = art-film trailer, collab with 2 others, not a format to copy. 0 qualifying. Not added.
+- vivienne_veinne (NEW, 54K followers, "Art of Control & Empowerment"): 12 tiles, IG median 50.2K, newest 12 Jul 2026 in first 12. 150K+ OUT: DPeYQi-jNXh 4M (6 Oct 2025), DZaGuCjsNDm 373K (10 Jun), DGN6PieMIDy 278K (18 Feb 2025). 0 qualifying.
+  - DPeYQi-jNXh: 216K likes, 2,160 comments, 8,382 reposts, 57.9K sends, 9.3s. PARTLY WATCHED (2 moments, muted): woman in red satin gown on a grand staircase with two masked people in black, white ropes/leashes toward camera. Audio Ella Fitzgerald "Ooo Baby Baby". Caption "with my darlings" + 2 tags. No on-screen text seen.
+- missvenusrose DbIqP8bIlqj: 10.8K likes, 46 comments, 637 reposts, 3,979 sends, 6.4s. PARTLY WATCHED (2 moments, muted): close-up of black stiletto heels and stockinged legs, no face, caption one rose emoji, original audio.
+Batch 12 COMPLETE: 10 accounts, 4 added, 1 dead handle replaced.
