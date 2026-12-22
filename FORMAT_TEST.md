@@ -30,3 +30,13 @@ Sorting, committed BEFORE views were read:
 - satine.laurent: A 1,4,6 | N 2,3,5,7,9,11,12 | U 8,10
 - praytosaintstella: A none | all N (cannot test)
 - lady_perse__: A 3 | U 4 | rest N
+Results (thousands, IG counts):
+| Account | A median (n) | N median (n) | Ratio | Note |
+|---|---|---|---|---|
+| lady_perse__ | 165 (1) | 41.3 (10) | 4.0x | one reel only, her top reel |
+| goddessazizza | 30.3 (5) | 9.6 (6) | 3.2x | confounded by date: Nov A 7.4, 7.7 vs N 7.0-13.9 (no gap); Oct A 30.3, 60.4, 78.3 vs N 10.4, 76.4 |
+| satine.laurent | 5.1 (3) | 5.6 (7) | 0.9x | no benefit; one A reel was hours old |
+| missflora___, praytosaintstella | - | - | - | no A covers, not testable |
+Verdict: weaker than test 1. Format A can produce an account's top reel but does not reliably lift views. Treat as worth testing, not proven.
+
+## Batch 13 notes are in NOTES_ROUND2.md

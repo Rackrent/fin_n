@@ -257,3 +257,5 @@ Batch 11 COMPLETE: 10 new creator accounts, 8 added.
 - missvenusrose DbIqP8bIlqj: 10.8K likes, 46 comments, 637 reposts, 3,979 sends, 6.4s. PARTLY WATCHED (2 moments, muted): close-up of black stiletto heels and stockinged legs, no face, caption one rose emoji, original audio.
 Batch 12 COMPLETE: 10 accounts, 4 added, 1 dead handle replaced.
 - FORMAT TEST done, see FORMAT_TEST.md
+
+## Batch 13 (22 Dec 2026), window starts 15 Dec 23:06 IST
