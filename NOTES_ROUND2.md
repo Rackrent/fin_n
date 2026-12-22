@@ -183,3 +183,8 @@ METHOD: following dialog must be scrolled; earlier dialog reads only captured th
 - ltx_empress (NEW, 15.1K followers): 12 tiles, IG count not visible, Sort Feed median 6.0K, newest 13 Nov. 0 qualifying.
 - trinityyy_princess (NEW, three y's, 90K followers; separate from listed trinityyyy_princess): 12 tiles, IG median 81.7K, newest 1 Dec, 150K+ none. 0 qualifying.
 - aurora0_0latex (NEW, 48K followers, labelled "AI-generated profile"): 12 tiles, IG median 20.3K, newest 19 Dec, best in window DhFfHLGuOvo 8,188. 150K+ OUT: DgEL6aUOO7Q 237K (23 Nov). 0 qualifying.
+- violet.lattee (NEW, 108K followers, Italy, latex): 12/12 dates read on 2nd visit, Sort Feed median 127.6K, newest 12 Nov. 150K+ all OUT: DWcDcIHDFDB 560K (29 Mar), DVHkMSND9ZF 439K (24 Feb), DbTkj8BKYoM 269.9K SF (27 Jul), DWCbEpDDJMD 252K (19 Mar). 0 qualifying.
+- rubber_femme (NEW, 15.5K followers): 12 tiles, IG median 27.8K, newest 20 Dec: DhK2gFOogDo 40.4K (1.5x). 150K+ none. 0 qualifying.
+- leather.annet dialog: really follows only 5 (first 5 rows: latex.annet, karmakqeen, latex.juliana.official, wordt_rubber, y.kny). Everything below is Instagram's own suggestions.
+METHOD CORRECTION: short following lists are padded with "Suggested for you" accounts. Compare with the "N following" count. Some earlier "from X's following" sources may really be suggestions.
+- WINNER CONTENT leather.annet DhFPwrGIzcT: PARTLY WATCHED (3 frames of a 12.9s loop, muted). Tight close-up of a dark leather jacket, hand working the zip, warm light, face not shown in those frames. No on-screen text in those frames, no caption, "Original audio". Reel page 22 Dec: 1,773 likes, 16 comments, 35 reposts, 117 sends. Visible comments are emoji only.
