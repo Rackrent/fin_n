@@ -146,3 +146,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
   - Other 150K+ tiles not dated (not needed: off-niche regardless).
 - kinzermb (NEW, from ladylexiofficial): OFF-NICHE (mind-and-body author/podcast, 559K followers). Grid median 530K. Not outlier-checked further; not added to handle file.
 - mistresschievous (handle file; dialog following): bignic303, pvcfun69, akki_4441, ryanperrin84, vesperdomme, maevebynight, dctdygysdx12, yann57424, michele_9540, iurkov81, rustyhaynes50, xqattack. Niche-looking: vesperdomme, maevebynight.
+- vesperdomme (NEW, from mistresschievous): 12 tiles, median 11.1K, 150K+ none. 0 qualifying.
