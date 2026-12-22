@@ -293,3 +293,4 @@ Batch 13 COMPLETE: 10 accounts, 7 added. 0 new winners. RE-CHECK stacy.quartz Dh
 - missroperxx Ddm0HNWIyck (OUT, 22 Sep UTC): 175.7K overlay, collab with latexcharms, 3,876 likes, 84 comments, 65 reposts, 546 sends, 8.5s. PARTLY WATCHED (2 moments, muted): smiling in a transparent catsuit, then blank unflattering face close to camera. Caption "Clocked OUT." Comedy switch.
 - thank.you.empress C7HW5xEg_Hj (OUT, 18 May 2024): 1.6M, 36.9K likes, 368 comments, 4 reposts, 31 sends, 6.4s. PARTLY WATCHED (2 moments, muted): ordinary living room, woman in a long summer dress holding a flogger over her shoulder, partner mostly out of frame. Caption tells a story about daily "errors" and punishment for making the bed wrong.
 Batch 14 COMPLETE: 12 accounts (3 private), 6 added. 0 new winners.
+- WATCHLIST created and first check done 22 Dec ~23:30 IST. See WATCHLIST.md.
