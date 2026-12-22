@@ -211,3 +211,5 @@ Batch 9 COMPLETE: 9 new accounts, 6 added (kaoru_l_k not checked, moved to batch
 - 1800dominatrix (REFRESH, 152K followers, Berlin): 12 tiles, IG median 64.5K, newest 20 Dec. In window: DhJNGZqy0j4 95.6K (20 Dec, 1.5x), DhDu7fughst 64.5K, DhJQPAsAYlP 37K. OUT: DVbIsadgO3z 8.6M (6 Mar 2026, format reference), Dg2zFfOgHgL 175K (12 Dec). 0 qualifying.
 - latex_and_leather_passion (NEW, 68.6K followers, feature/repost page): 12 tiles, IG median 14.9K, newest 20 Dec, best in window DhLFV4eAxF7 6,292. 150K+ none. 0 qualifying.
 - latex_time (NEW, 104K followers, feature page): 12 tiles, 11 IG counts read, median 22.7K, newest reel 17 Sep (inactive on reels). 150K+ none among those read. 0 qualifying.
+- iconic_leather_beauties (NEW, 71.8K followers, leather feature page, several posts a day): 12 tiles all since 18 Dec, IG median 3.3K, best DhN9nJ_sVoF 18.8K (21 Dec, 5.7x in ~1 day). 150K+ none. 0 qualifying. Good discovery page.
+- fashionleatherfan (NEW, 246K followers, 114K posts, faux-leather promo page): IG count not visible; Sort Feed views on the 9 in-window reels read 734-3.8K. 0 qualifying. Not added (low reach, promo page).
