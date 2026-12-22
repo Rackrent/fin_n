@@ -133,3 +133,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - Niche candidates to check: roxyvalelatex, latex.gallery_, chiara_in_leather, ltx.glvs.models, arianagrande124_latexlover.
 - roxyvalelatex (NEW, from ladykaty420): 1 tile, median 254, 150K+ none. 0 qualifying.
 - latex.gallery_ (NEW, from ladykaty420): 4 tiles, median 454, 150K+ none. 0 qualifying.
+- chiara_in_leather (NEW, from ladykaty420): 5 tiles, median 33, 150K+ none. 0 qualifying.
