@@ -238,3 +238,10 @@ Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
 - One lead (a commenter) turned out to be a private person, not a creator. Dropped.
 - FORMAT PATTERN (2 independent accounts, both OUT of window): ~7s single shot, one clothed dominant woman, a person on all fours beneath/in front of her, luxury interior, no text seen on screen, one calm caption line addressed to the viewer. 1800dominatrix DVbIsadgO3z 8.6M; mis.tress.eb Df0NhpGSvlZ 226K (16x). Two examples only: a hypothesis, not proof.
 Batch 11 COMPLETE: 10 new creator accounts, 8 added.
+
+## Batch 12 (22 Dec 2026): US femdom, window starts 15 Dec 22:32 IST
+- Push of batches up to 11 verified on GitHub at 1db9409.
+- mis.tress.eb follows 1,214, 71 read, mostly art/design/self-help. Niche-looking: domsubliving, kinkmeslow, klinikbondage, underworldgirls_, chyrpe, libidexofficial.
+- satine.laurent follows 280, about 90 read. Niche-looking: mistressdaphne, empress.scarlet.xo, lady_perse__, missvenusrose, praytosaintstella, miss.kay.love, missjaiya, missmaggiepeach, vivienne_veinne, zoe_theprincess_ford, cleokali_x, boundtheorystudio, tiedstyle, shibari.study, healingwithkink, houseofiris.official, satinelaurentofficial.
+- domsubliving (NEW, 67K followers, D/s education brand): 12 tiles, IG median 32.8K, newest 21 Dec: DhNpK4gxz2M 11K. 150K+ OUT: DRR-VPGEdun 240K (20 Nov 2025), Db3qT1pSnxD 235K (11 Aug), DXHOw7ySjIG 179K (14 Apr). 0 qualifying.
+- mistressdaphne (NEW, 1,352 followers): 3 tiles, median 8.6K, newest 12 Mar 2025. Inactive, not added. 0 qualifying.
