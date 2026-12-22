@@ -126,3 +126,6 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
   - Result: 1 in-window outlier, OFF-NICHE (sponsored promo). Flagged, not counted as niche winner.
 - bria_lestrange (NEW, from lady_diyosa): 0 posts/reels grid (profile only). 0 qualifying.
 - missyvanlicks (NEW, from lady_diyosa): 12 tiles, median 3.6K, 150K+ none. 0 qualifying.
+
+## Batch 5 (2026-12-22, from handle file, after miss.kitty.shanti)
+- miss.kitty.shanti (handle file): 12 tiles, median 182K. 150K+ all OUT (dates from reel pages): DH6pXBCsFd6 756K (2 Apr 2025), DHDWpFUsn0O 182K (11 Mar 2025), DFfFTEdM25A 235K (31 Jan 2025), DD5k4oJK3qC 2.3M (23 Dec 2024), DB-nBLBNFVr 10.2M (5 Nov 2024), DA8jlZmtxYI 470K (10 Oct 2024). 0 qualifying.
