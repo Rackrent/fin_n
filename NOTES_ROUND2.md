@@ -149,3 +149,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - vesperdomme (NEW, from mistresschievous): 12 tiles, median 11.1K, 150K+ none. 0 qualifying.
 - Correction: danicolexx and kinzermb were wrongly added to the handle file; removed (both off-niche).
 - maevebynight (NEW, from mistresschievous): 0 reels. 0 qualifying.
+- mistressfelinaa dialog (batch 6): 12 following: janderson1502ja, der_weisse_raum, cathouseclothing, sunnykathi92, wolfofwallst, callmexgabrielle, stellina_bridalstory, emmchen.erdbeer, hannah_sowas_von_egal, richardmille, goddessvanessadotcom, jadeadamsuwu. Niche-looking: goddessvanessadotcom, callmexgabrielle. Not yet checked.
