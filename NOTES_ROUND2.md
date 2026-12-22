@@ -213,3 +213,5 @@ Batch 9 COMPLETE: 9 new accounts, 6 added (kaoru_l_k not checked, moved to batch
 - latex_time (NEW, 104K followers, feature page): 12 tiles, 11 IG counts read, median 22.7K, newest reel 17 Sep (inactive on reels). 150K+ none among those read. 0 qualifying.
 - iconic_leather_beauties (NEW, 71.8K followers, leather feature page, several posts a day): 12 tiles all since 18 Dec, IG median 3.3K, best DhN9nJ_sVoF 18.8K (21 Dec, 5.7x in ~1 day). 150K+ none. 0 qualifying. Good discovery page.
 - fashionleatherfan (NEW, 246K followers, 114K posts, faux-leather promo page): IG count not visible; Sort Feed views on the 9 in-window reels read 734-3.8K. 0 qualifying. Not added (low reach, promo page).
+- incredibly_sexy_ (NEW, 89.2K followers, general "sexy girls" page): 12 tiles, 11 IG counts, median 16.9K, newest 14 Nov. 0 qualifying. Not added (generic, inactive).
+- kitty_loves_latex (NEW, 7,803 followers, latex clothing maker): 12 tiles, IG median 3.1K, newest 20 Dec: DhJdkAhSUO- 6,866. 150K+ none. 0 qualifying.
