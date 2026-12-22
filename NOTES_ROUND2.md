@@ -140,3 +140,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - Batch size changed to 10 accounts per batch, per user request.
 - ltx.glvs.models (NEW, from ladykaty420): 12 tiles, median 3.0K, 150K+ none. 0 qualifying.
 - arianagrande124_latexlover (NEW, from ladykaty420): 0 reels (profile only). 0 qualifying.
+- ladylexiofficial (handle file; dialog following): bccoberlin, _oscarpatel_, winniethezhu, kivenro.flexibility, danicolexx, kinzermb, evilqueenpriv (in list), tfourtofficial, club8ing, bonez187erz, karosaves, storieswithkiki. Niche-looking to check: danicolexx, kinzermb.
