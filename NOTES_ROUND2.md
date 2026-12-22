@@ -199,3 +199,6 @@ METHOD CORRECTION: short following lists are padded with "Suggested for you" acc
 METHOD CORRECTION: on cross-posted reels the Sort Feed overlay shows two view numbers (Instagram, then a second with a blue icon, probably Facebook). The old parser took the second one. So the "IG vs Sort Feed mismatch" was a parser error, and SF-only medians from batch 7 may be too low. Use the IG count.
 - wordt_rubber (NEW, 1,801 followers, photographer, Moscow): 11 tiles, IG median 11.5K, newest 31 Oct, 150K+ none. 0 qualifying.
 - karmakqeen (NEW, 41.5K followers, Russian comedy blogger): 12 tiles, IG median 25.8K. OFF-NICHE, not added. In window best DhLGADnRBq1 144K (20 Dec, 5.6x, under 150K). 150K+ all OUT: DV_PX3bja4U 14M (17 Mar), DQwfUNyjUFD 4.6M (7 Nov 2025), Dgz1laSt5k3 215K (11 Dec). 0 qualifying.
+- lolancls (NEW, 13.9K followers, creative portrait): 12 tiles, IG median 3.6K, newest 12 Dec, 150K+ none. 0 qualifying.
+- viktoriaa.shh (NEW, 9,474 followers, Ukrainian TikToker/shop, niche unclear, not added): 12 tiles, IG median 12.4K, newest 22 Dec, best in window DhNhuIiujbH 23.9K. 150K+ none. 0 qualifying.
+- ladymarkazi (CORRECTED with IG counts): median 38.9K (not 16.6K). In window DhGafnzIp6s 10.1K. OUT: Dg5FIT... 160K (13 Dec). Still 0 qualifying.
