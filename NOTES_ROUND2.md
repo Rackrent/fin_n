@@ -188,3 +188,6 @@ METHOD: following dialog must be scrolled; earlier dialog reads only captured th
 - leather.annet dialog: really follows only 5 (first 5 rows: latex.annet, karmakqeen, latex.juliana.official, wordt_rubber, y.kny). Everything below is Instagram's own suggestions.
 METHOD CORRECTION: short following lists are padded with "Suggested for you" accounts. Compare with the "N following" count. Some earlier "from X's following" sources may really be suggestions.
 - WINNER CONTENT leather.annet DhFPwrGIzcT: PARTLY WATCHED (3 frames of a 12.9s loop, muted). Tight close-up of a dark leather jacket, hand working the zip, warm light, face not shown in those frames. No on-screen text in those frames, no caption, "Original audio". Reel page 22 Dec: 1,773 likes, 16 comments, 35 reposts, 117 sends. Visible comments are emoji only.
+
+## Batch 9 (22 Dec 2026): more new accounts
+- **gblacklouise (NEW, 47.4K followers, Moscow, corset maker/creator): WINNER CANDIDATE DhCXe_aNiJW, IG 418K, posted 17 Dec 10:25 IST, 20x IG median 20.9K (12 tiles).** Others in window: DhFAxxqNqdJ 49.4K, Dg-0p83NBkz 10.3K, Dg-Yt48NmcA 20.9K. OUT: DWew-0DDdoO 929K (31 Mar), DXoFP5JDeex 161K (27 Apr).
