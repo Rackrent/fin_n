@@ -289,3 +289,7 @@ Batch 13 COMPLETE: 10 accounts, 7 added. 0 new winners. RE-CHECK stacy.quartz Dh
 - missroperxx (NEW, 49K followers, chyrpe brand ambassador): 12 tiles, IG median 12K, newest 22 Dec, best in window Dg_LG-eID5M 7,936. 150K+ OUT: Ddm0HNWIyck 175K (23 Sep, 14.6x). 0 qualifying.
 - domina_snow (NEW, 56.6K followers, Goddess Alexandra Snow, femdom educator): 12 tiles, IG median 19.3K, newest 9 Dec. 150K+ none. 0 qualifying.
 - themissgingerr (NEW, 16.2K followers, "Longtime Femdom"): 11 tiles, IG median 34.8K, newest 3 Dec. 150K+ none. 0 qualifying.
+- thelordlexie: private profile. Skipped, not added.
+- missroperxx Ddm0HNWIyck (OUT, 22 Sep UTC): 175.7K overlay, collab with latexcharms, 3,876 likes, 84 comments, 65 reposts, 546 sends, 8.5s. PARTLY WATCHED (2 moments, muted): smiling in a transparent catsuit, then blank unflattering face close to camera. Caption "Clocked OUT." Comedy switch.
+- thank.you.empress C7HW5xEg_Hj (OUT, 18 May 2024): 1.6M, 36.9K likes, 368 comments, 4 reposts, 31 sends, 6.4s. PARTLY WATCHED (2 moments, muted): ordinary living room, woman in a long summer dress holding a flogger over her shoulder, partner mostly out of frame. Caption tells a story about daily "errors" and punishment for making the bed wrong.
+Batch 14 COMPLETE: 12 accounts (3 private), 6 added. 0 new winners.

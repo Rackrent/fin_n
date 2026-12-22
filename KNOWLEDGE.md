@@ -85,3 +85,6 @@ Format test result: see FORMAT_TEST.md. Woman + submissive cover: higher median 
 ### Update after batch 13: two more formats (hypotheses)
 C "Story to camera": ineedvalentina DTRydUUiD6s, 277K, ~20x median, 80s, hook text "I found a submissive in the wild", captions (9 Jan 2026, out of window). Closest to actual findom.
 D "Laughing-at-you POV": stacy.quartz DhF6aXIzqS_, 120K, 4.6x median, 9s, group of women point at the viewer (20 Dec 2026, in window, still under 150K).
+
+### Update after batch 14: humour
+Two more past hits lean on comedy: missroperxx Ddm0HNWIyck 175K (14.6x, "Clocked OUT" face switch), thank.you.empress C7HW5xEg_Hj 1.6M (everyday home setting, funny chore-punishment caption). Both out of window. Explicit findom accounts checked so far have low medians (1.8K-14K).
