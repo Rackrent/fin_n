@@ -151,3 +151,13 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - maevebynight (NEW, from mistresschievous): 0 reels. 0 qualifying.
 - mistressfelinaa dialog (batch 6): 12 following: janderson1502ja, der_weisse_raum, cathouseclothing, sunnykathi92, wolfofwallst, callmexgabrielle, stellina_bridalstory, emmchen.erdbeer, hannah_sowas_von_egal, richardmille, goddessvanessadotcom, jadeadamsuwu. Niche-looking: goddessvanessadotcom, callmexgabrielle. Not yet checked.
 - goddessvanessadotcom (batch 6, from mistressfelinaa): 8 tiles, median 12.8K, 150K+ none. 0 qualifying.
+
+## Batch 7 (22 Dec 2026, window starts 15 Dec 21:38 IST)
+METHOD: views + post date now read from the user's "Sort Feed" extension overlay on each grid tile (times are IST). Cross-checked on leather.annet DhFPwrGIzcT: overlay 19 Dec 01:02:02 IST = Instagram 18 Dec 19:32 UTC. The overlay also explains earlier "views not visible" results (extension text hid the native count from the old reader).
+- maevebynight (re-check): 24 posts, 203 followers, no Reels tab. Confirmed 0.
+- callmexgabrielle: 0 posts, 870 followers. Bio "Fashion model". Not added to handle file.
+- angel.inezbalina (re-check, RESOLVED): 12/12 read, median 64.1K. Only in-window reel Dg-ngaaMSg9 8.6K (15 Dec). 150K+ all OUT: DguyBaXsInp 177.8K (9 Dec), De4vYGpsla9 207K (24 Oct), DdEgsnUMuHI 262.6K (9 Sep). 0 qualifying.
+- stephadaviess (re-check, RESOLVED): newest of first 6 tiles read is 24 Nov, views 2.1K-26.2K. 0 qualifying.
+- darknmist (re-check, RESOLVED): 12/12 read, median 85.7K, newest 16 Nov. DbqpTQpzpNp 776.5K is dated 5 Aug, OUT. 0 qualifying.
+- leather.annet (winner re-read): DhFPwrGIzcT now 167.9K (22 Dec, Sort Feed), median 3.5K, 48x. Still qualifies. Not watched.
+- fetishladyelisa: profile unavailable.
