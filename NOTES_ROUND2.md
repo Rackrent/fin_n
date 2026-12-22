@@ -145,3 +145,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
   - DhGhdlSTYdf 1.4M, 18 Dec 2026 19:39 UTC (~3 days, IN WINDOW), ~4.4x median. Caption "A diva is HUNGRY". Reel page: 133K likes, 250 comments, 14.8K shares, 21.2K saves. OFF-NICHE: flagged, not counted. Not watched.
   - Other 150K+ tiles not dated (not needed: off-niche regardless).
 - kinzermb (NEW, from ladylexiofficial): OFF-NICHE (mind-and-body author/podcast, 559K followers). Grid median 530K. Not outlier-checked further; not added to handle file.
+- mistresschievous (handle file; dialog following): bignic303, pvcfun69, akki_4441, ryanperrin84, vesperdomme, maevebynight, dctdygysdx12, yann57424, michele_9540, iurkov81, rustyhaynes50, xqattack. Niche-looking: vesperdomme, maevebynight.
