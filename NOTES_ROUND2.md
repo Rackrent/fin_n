@@ -181,3 +181,5 @@ METHOD: following dialog must be scrolled; earlier dialog reads only captured th
 - extremleather (NEW, 4,409 followers, labelled "AI-generated profile"): 12 tiles, IG median 516, all in window, best 2,389. 0 qualifying. Not added to handle file (tiny, AI profile).
 - olivia.cielo (NEW, 27.9K followers, shiny fashion, Barcelona): 12 tiles, IG median 27.4K, newest 22 Dec. In window: DhBSdVjNMqK 50.9K (17 Dec, 1.9x). 150K+ all OUT: DNh2b9jun5o 322K (19 Aug 2025), DFXcSVJtOu3 182K (28 Jan 2025). 0 qualifying.
 - ltx_empress (NEW, 15.1K followers): 12 tiles, IG count not visible, Sort Feed median 6.0K, newest 13 Nov. 0 qualifying.
+- trinityyy_princess (NEW, three y's, 90K followers; separate from listed trinityyyy_princess): 12 tiles, IG median 81.7K, newest 1 Dec, 150K+ none. 0 qualifying.
+- aurora0_0latex (NEW, 48K followers, labelled "AI-generated profile"): 12 tiles, IG median 20.3K, newest 19 Dec, best in window DhFfHLGuOvo 8,188. 150K+ OUT: DgEL6aUOO7Q 237K (23 Nov). 0 qualifying.
