@@ -20,3 +20,7 @@ vivienne re-cut the 4M staircase 8 months later: 373K. leather.annet re-cut 11 h
 
 ## Limits
 Small samples, 5 accounts picked because they had hits, sorted by eye with views known, covers not full videos, pinned hits included, ages differ, no audience-country data. Association, not proof.
+
+# Test 2 (blind), 22 Dec 2026
+Accounts fixed before opening the grids: goddessazizza, missflora___, satine.laurent, praytosaintstella, lady_perse__. First 12 reels each. Covers sorted with view counts hidden, views read afterwards.
+Rule: A = woman AND a submissive/second person in a submissive role both visible on the cover. N = no. U = unclear (left out).
