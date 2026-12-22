@@ -141,3 +141,6 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - ltx.glvs.models (NEW, from ladykaty420): 12 tiles, median 3.0K, 150K+ none. 0 qualifying.
 - arianagrande124_latexlover (NEW, from ladykaty420): 0 reels (profile only). 0 qualifying.
 - ladylexiofficial (handle file; dialog following): bccoberlin, _oscarpatel_, winniethezhu, kivenro.flexibility, danicolexx, kinzermb, evilqueenpriv (in list), tfourtofficial, club8ing, bonez187erz, karosaves, storieswithkiki. Niche-looking to check: danicolexx, kinzermb.
+- danicolexx (NEW, from ladylexiofficial): OFF-NICHE (lifestyle/comedy about period cravings, relatable female content). Grid median 317K, all 12 tiles 150K+.
+  - DhGhdlSTYdf 1.4M, 18 Dec 2026 19:39 UTC (~3 days, IN WINDOW), ~4.4x median. Caption "A diva is HUNGRY". Reel page: 133K likes, 250 comments, 14.8K shares, 21.2K saves. OFF-NICHE: flagged, not counted. Not watched.
+  - Other 150K+ tiles not dated (not needed: off-niche regardless).
