@@ -134,3 +134,7 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - roxyvalelatex (NEW, from ladykaty420): 1 tile, median 254, 150K+ none. 0 qualifying.
 - latex.gallery_ (NEW, from ladykaty420): 4 tiles, median 454, 150K+ none. 0 qualifying.
 - chiara_in_leather (NEW, from ladykaty420): 5 tiles, median 33, 150K+ none. 0 qualifying.
+
+## Feed scroll (2026-12-22)
+- Scrolled instagram.com/reels/ (one screen). Mostly general content. Findom-adjacent owners seen: xdonnavalentina (already in list), solelymalinajade (heels, adjacent, not added), cs.nyxnightshade (mdni, not findom, not added). Low yield; using the following-list method for the batch.
+- Batch size changed to 10 accounts per batch, per user request.
