@@ -203,4 +203,9 @@ METHOD CORRECTION: on cross-posted reels the Sort Feed overlay shows two view nu
 - viktoriaa.shh (NEW, 9,474 followers, Ukrainian TikToker/shop, niche unclear, not added): 12 tiles, IG median 12.4K, newest 22 Dec, best in window DhNhuIiujbH 23.9K. 150K+ none. 0 qualifying.
 - ladymarkazi (CORRECTED with IG counts): median 38.9K (not 16.6K). In window DhGafnzIp6s 10.1K. OUT: Dg5FIT... 160K (13 Dec). Still 0 qualifying.
 - angel.inezbalina re-check: reel page overlay shows a single view count, 8.6K, for Dg-ngaaMSg9 (15 Dec 23:29 IST). 0 qualifying confirmed. Her grid median was read with the old parser.
-Batch 9 COMPLETE: 10 new accounts, 6 added.
+Batch 9 COMPLETE: 9 new accounts, 6 added (kaoru_l_k not checked, moved to batch 10).
+
+## Batch 10 (22 Dec 2026)
+- latex.juliana.official follows 53, 46 read: elmundo1901 minodumonti latex.juliana bram.vanbael1996 violet.lattee r6katanaa brightandshinystore artist.juliana latexskinpl girls_in_tights_too latex_and_leather_passion noirmodanl latexmagic hirogatoinc rubberfashion.de leohex_official latex_time mrwilliamwilde speerise_usa misscourtneyuk spandexheaven slinkystylez_com j_spank_bondage latex_fashion_design olivia.cielo vika_tregubova_ 1800dominatrix simonolatex leggings.on.my.mind sleekcheekcouture dvnt.lingerie kitty_loves_latex glushilki_live stunning_shiny_latex shariki_fonariki_moscow iconic_leather_beauties before_and_after_latex al.beleth incredibly_sexy_ latexcrazy nejnoost fashionleatherfan wordt_rubber cataleya.gold hookahplace_wellton perehontsev_ph
+- kaoru_l_k (NEW, 33.8K followers, Tokyo, shiny fashion/kigurumi): 12 tiles, IG median 30.2K, newest 15 Dec 04:27 IST (just out of window). 150K+ none. 0 qualifying.
+- 1800dominatrix (REFRESH, 152K followers, Berlin): 12 tiles, IG median 64.5K, newest 20 Dec. In window: DhJNGZqy0j4 95.6K (20 Dec, 1.5x), DhDu7fughst 64.5K, DhJQPAsAYlP 37K. OUT: DVbIsadgO3z 8.6M (6 Mar 2026, format reference), Dg2zFfOgHgL 175K (12 Dec). 0 qualifying.
