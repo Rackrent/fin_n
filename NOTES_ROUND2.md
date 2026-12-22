@@ -215,3 +215,9 @@ Batch 9 COMPLETE: 9 new accounts, 6 added (kaoru_l_k not checked, moved to batch
 - fashionleatherfan (NEW, 246K followers, 114K posts, faux-leather promo page): IG count not visible; Sort Feed views on the 9 in-window reels read 734-3.8K. 0 qualifying. Not added (low reach, promo page).
 - incredibly_sexy_ (NEW, 89.2K followers, general "sexy girls" page): 12 tiles, 11 IG counts, median 16.9K, newest 14 Nov. 0 qualifying. Not added (generic, inactive).
 - kitty_loves_latex (NEW, 7,803 followers, latex clothing maker): 12 tiles, IG median 3.1K, newest 20 Dec: DhJdkAhSUO- 6,866. 150K+ none. 0 qualifying.
+- cataleya.gold (NEW, 24K followers, Munich, fashion/heels): 12 tiles, IG median 7.7K, dates not visible, 150K+ none. 0 qualifying. Not added (general fashion).
+- leggings.on.my.mind (NEW, 92.7K followers, leggings page): 12 tiles, IG median 17.1K, newest 29 Oct. 150K+ none. 0 qualifying. Not added (inactive on reels).
+- FORMAT REFERENCE (OUT of window) 1800dominatrix DVbIsadgO3z: overlay 8.7M / grid 8.6M, posted 2026-03-06 08:11 UTC, 113K likes, 1,899 comments, 4,114 reposts, 178K sends, 7.0s. PARTLY WATCHED (3 moments, muted): filmed from above in a marble hall, woman in black coat with a crop/cane walks behind a figure in black crawling on all fours. No on-screen text seen. Caption "Do you wish you were more than watching?" Audio: Vivaldi "Winter" version. Comments include on-target submissive replies.
+- WATCH DhJNGZqy0j4 (1800prod + 2 others, collab): 95.6K, IG time 2026-12-19 20:38 UTC, 5,642 likes, 147 comments, 223 reposts, 1,107 sends, 10.1s. PARTLY WATCHED (2 moments, muted): two women in black latex in a period room with a whip in foreground, a person on the floor. Audio Portishead "Humming". Under 150K.
+- NEXT LEADS (femdom, not yet checked): 1800prod, mis.tress.eb, lady_lorens82, latexmagic, latex.juliana, latex_fashion_design, simonolatex.
+Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
