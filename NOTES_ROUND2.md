@@ -245,3 +245,5 @@ Batch 11 COMPLETE: 10 new creator accounts, 8 added.
 - satine.laurent follows 280, about 90 read. Niche-looking: mistressdaphne, empress.scarlet.xo, lady_perse__, missvenusrose, praytosaintstella, miss.kay.love, missjaiya, missmaggiepeach, vivienne_veinne, zoe_theprincess_ford, cleokali_x, boundtheorystudio, tiedstyle, shibari.study, healingwithkink, houseofiris.official, satinelaurentofficial.
 - domsubliving (NEW, 67K followers, D/s education brand): 12 tiles, IG median 32.8K, newest 21 Dec: DhNpK4gxz2M 11K. 150K+ OUT: DRR-VPGEdun 240K (20 Nov 2025), Db3qT1pSnxD 235K (11 Aug), DXHOw7ySjIG 179K (14 Apr). 0 qualifying.
 - mistressdaphne (NEW, 1,352 followers): 3 tiles, median 8.6K, newest 12 Mar 2025. Inactive, not added. 0 qualifying.
+- empress.scarlet.xo: private profile, 176 followers. Skipped, not added.
+- lady_perse__ (two underscores, 123K followers, "Lady Perse"): likely the current handle of the dead lady_perse_ entry (same name, one extra underscore; not confirmed as the same person). 12 tiles, IG median 42K, newest 2 Dec. 150K+ OUT: Dfr5TM7sUHH 165K (13 Nov). 0 qualifying. Replaces lady_perse_ in the handle file.
