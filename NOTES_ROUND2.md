@@ -177,3 +177,5 @@ METHOD: following dialog must be scrolled; earlier dialog reads only captured th
 - Web search for findom/latex Instagram lists: only OnlyFans roundups and general fashion lists, no usable handles.
 - peytonshiny (NEW, 83.4K followers, posts daily, "Shiny Looks"): 12 tiles, IG median 21.6K, newest 22 Dec, 8 reels in window, best Dg8clpfNXeF 21.6K / DhER39aN8jD 22.2K. 150K+ none. 0 qualifying.
 - shinyysasha (NEW, 39.8K followers, US flag, latex model): 12 tiles, IG median 34.2K, newest 21 Dec, best in window DhDrPHPPHUY 39.1K (17 Dec). 150K+ none. 0 qualifying.
+- shinyladyxo (NEW, 46.2K followers): 12 tiles, IG median 106K, newest 19 Dec. In window: DhGnqkPp42G 17.3K. 150K+ all OUT: DgnRsoQuf0R 161K (6 Dec), DQtesi9jL1T 507K (6 Nov 2025), DMfYUi5sJbO 702K (24 Jul 2025), DFK7GvTMif2 11.7M (23 Jan 2025, all-time format reference). 0 qualifying.
+- extremleather (NEW, 4,409 followers, labelled "AI-generated profile"): 12 tiles, IG median 516, all in window, best 2,389. 0 qualifying. Not added to handle file (tiny, AI profile).
