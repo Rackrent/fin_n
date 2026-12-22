@@ -24,3 +24,9 @@ Small samples, 5 accounts picked because they had hits, sorted by eye with views
 # Test 2 (blind), 22 Dec 2026
 Accounts fixed before opening the grids: goddessazizza, missflora___, satine.laurent, praytosaintstella, lady_perse__. First 12 reels each. Covers sorted with view counts hidden, views read afterwards.
 Rule: A = woman AND a submissive/second person in a submissive role both visible on the cover. N = no. U = unclear (left out).
+Sorting, committed BEFORE views were read:
+- goddessazizza (partly blind: Sort Feed multiplier was visible): A 2,3,9,11,12 | N 4,5,6,7,8,10 | U 1
+- missflora___: A none | U 5,11 | rest N (cannot test)
+- satine.laurent: A 1,4,6 | N 2,3,5,7,9,11,12 | U 8,10
+- praytosaintstella: A none | all N (cannot test)
+- lady_perse__: A 3 | U 4 | rest N
