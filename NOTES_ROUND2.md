@@ -179,3 +179,5 @@ METHOD: following dialog must be scrolled; earlier dialog reads only captured th
 - shinyysasha (NEW, 39.8K followers, US flag, latex model): 12 tiles, IG median 34.2K, newest 21 Dec, best in window DhDrPHPPHUY 39.1K (17 Dec). 150K+ none. 0 qualifying.
 - shinyladyxo (NEW, 46.2K followers): 12 tiles, IG median 106K, newest 19 Dec. In window: DhGnqkPp42G 17.3K. 150K+ all OUT: DgnRsoQuf0R 161K (6 Dec), DQtesi9jL1T 507K (6 Nov 2025), DMfYUi5sJbO 702K (24 Jul 2025), DFK7GvTMif2 11.7M (23 Jan 2025, all-time format reference). 0 qualifying.
 - extremleather (NEW, 4,409 followers, labelled "AI-generated profile"): 12 tiles, IG median 516, all in window, best 2,389. 0 qualifying. Not added to handle file (tiny, AI profile).
+- olivia.cielo (NEW, 27.9K followers, shiny fashion, Barcelona): 12 tiles, IG median 27.4K, newest 22 Dec. In window: DhBSdVjNMqK 50.9K (17 Dec, 1.9x). 150K+ all OUT: DNh2b9jun5o 322K (19 Aug 2025), DFXcSVJtOu3 182K (28 Jan 2025). 0 qualifying.
+- ltx_empress (NEW, 15.1K followers): 12 tiles, IG count not visible, Sort Feed median 6.0K, newest 13 Nov. 0 qualifying.
