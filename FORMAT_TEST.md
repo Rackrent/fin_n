@@ -1,5 +1,5 @@
 # Format test, 22 Dec 2026
-Method: 47 reels on 5 grids. First 12 tiles each for vivienne_veinne, mis.tress.eb and 1800dominatrix, all 7 for missvenusrose, first 16 for leather.annet (covers seen for 12). Sorted by COVER IMAGE, views = Instagram grid count. In thousands.
+Method: 59 reels on 5 grids, 55 covers seen. First 12 tiles each for vivienne_veinne, mis.tress.eb and 1800dominatrix, all 7 for missvenusrose, first 16 for leather.annet (covers seen for 12). Sorted by COVER IMAGE, views = Instagram grid count. In thousands.
 
 ## A. Woman AND submissive both on the cover vs neither/solo
 | Account | With | Median | Without | Median | Ratio |
@@ -12,7 +12,7 @@ Exception: 1800 Dg2zFfOgHgL 175K has no submissive on the cover (five women in l
 
 ## B. Close-ups
 - missvenusrose heels: 13.5 (posted 22 Dec, <1 day old), 219, 277. Other reels: 1.7, 9.2, 9.9, 10.7.
-- leather.annet: zip close-up 167K, but a shorter edit of the same shoot (DhFQAF6oQFU, 8.8s vs 12.9s, posted 11h later) got 4.5K. Other close-ups 6.7K and 2.7K. Account median ~3.7K.
+- leather.annet: zip close-up 167K, but a shorter edit of the same shoot (DhFQAF6oQFU, 8.8s vs 12.9s, posted 11h later) got 4.5K. Other close-ups 6.7K and 2.7K. Account median ~4K (16 reels).
 - vivienne plain heel 35.5K, 1800 row of heels 75.4K: above their solo medians, not hits.
 
 ## Re-cutting a hit
