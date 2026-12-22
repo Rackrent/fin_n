@@ -231,3 +231,5 @@ Batch 10 COMPLETE: 10 accounts (9 new, 1 refresh), 5 added.
 - miss.rosi.riot (NEW, 3,634 followers, Germany, "Dominant energy"): 12 tiles, IG median 5.0K, newest 16 Dec: DhAmHEutLOC 1,287. 150K+ none. 0 qualifying.
 - missflora___ (NEW, 29.8K followers, Zurich): 12 tiles, IG median 12.9K, newest 15 Dec 18:24 IST (just out of window) 8,042. 150K+ none. 0 qualifying.
 - zaira.the.muse (NEW, 2,120 followers, "The aesthetics of d0minance"): 12 tiles, IG median 406, newest 9 Dec. 0 qualifying. Not added (very small).
+- lil.bathory (NEW, 48.1K followers, alt model, niche unclear): 12 tiles, IG median 119K, newest 28 Jul 2026 (inactive). 150K+ OUT: DamB4WyJzS2 230K (10 Jul), DXigCIkjyCP 225K (25 Apr). 0 qualifying. Not added.
+- satine.laurent (NEW, 12.7K followers, New York, "psychology of power, desire & intimacy"): 12 tiles, IG median 5.6K, newest 22 Dec, best in window DhI9iQgxH05 7,115. 150K+ none. 0 qualifying. US femdom, added.
