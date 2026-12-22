@@ -264,3 +264,5 @@ Batch 12 COMPLETE: 10 accounts, 4 added, 1 dead handle replaced.
 - ladyelectradominatrix (NEW, 79.6K followers, NYC/Miami/Europe): 12 tiles, IG median 25.4K, newest reel 28 Dec 2022 (inactive on reels). 150K+ none. 0 qualifying. Not added.
 - mistressmercyxox (NEW, 125K followers): 12 tiles, IG median 30.3K, newest 22 Dec, best in window DhKz8AYIPYx 21.4K. 150K+ none. 0 qualifying.
 - goddess.sylvanas (NEW, 506K followers, "Appalachian goth", goth/alt personality, femdom fit unclear): 12 tiles, IG median 351K, newest 12 Dec. 10 of 12 over 150K, all OUT, top Df7q2k1hcwG 1M (19 Nov), DgGC0d2vDbl 752K (24 Nov). 0 qualifying.
+- stacy.quartz (NEW, 88.5K followers, Canada, latex creator): 12 tiles, IG median 25.9K, newest 20 Dec. NEAR-WINNERS in window: DhF6aXIzqS_ 119K (20 Dec 23:41 IST, 4.6x), DhBvUdyTiVC 109K (17 Dec, 4.2x), Dg8lt30TQJX 103K (16 Dec, 4.0x). None at 150K yet. RE-CHECK DhF6aXIzqS_.
+- mrs.kmita (NEW, 490K followers, women's lifestyle page): 12 tiles, IG median 95.8K. In window DhCJT-nBfMz 236K (17 Dec, 2.5x). OFF-NICHE, not counted, not added.
