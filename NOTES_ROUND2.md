@@ -144,3 +144,4 @@ Rules: no follows, likes, comments, DMs. 1–2s pacing. Views from grid, dates f
 - danicolexx (NEW, from ladylexiofficial): OFF-NICHE (lifestyle/comedy about period cravings, relatable female content). Grid median 317K, all 12 tiles 150K+.
   - DhGhdlSTYdf 1.4M, 18 Dec 2026 19:39 UTC (~3 days, IN WINDOW), ~4.4x median. Caption "A diva is HUNGRY". Reel page: 133K likes, 250 comments, 14.8K shares, 21.2K saves. OFF-NICHE: flagged, not counted. Not watched.
   - Other 150K+ tiles not dated (not needed: off-niche regardless).
+- kinzermb (NEW, from ladylexiofficial): OFF-NICHE (mind-and-body author/podcast, 559K followers). Grid median 530K. Not outlier-checked further; not added to handle file.
